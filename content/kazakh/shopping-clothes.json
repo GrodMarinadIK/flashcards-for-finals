@@ -1,0 +1,258 @@
+{
+  "id": "shopping-clothes",
+  "title": "Киім және сауда — Одежда и покупки",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "shopping-clothes-001",
+      "kk": "киім",
+      "ru": "одежда",
+      "en": "clothes"
+    },
+    {
+      "id": "shopping-clothes-002",
+      "kk": "аяқкиім",
+      "ru": "обувь",
+      "en": "footwear"
+    },
+    {
+      "id": "shopping-clothes-003",
+      "kk": "жейде",
+      "ru": "рубашка",
+      "en": "shirt"
+    },
+    {
+      "id": "shopping-clothes-004",
+      "kk": "көйлек",
+      "ru": "платье",
+      "en": "dress"
+    },
+    {
+      "id": "shopping-clothes-005",
+      "kk": "шалбар",
+      "ru": "брюки",
+      "en": "trousers"
+    },
+    {
+      "id": "shopping-clothes-006",
+      "kk": "белдемше",
+      "ru": "юбка",
+      "en": "skirt"
+    },
+    {
+      "id": "shopping-clothes-007",
+      "kk": "күрте",
+      "ru": "куртка",
+      "en": "jacket"
+    },
+    {
+      "id": "shopping-clothes-008",
+      "kk": "етік",
+      "ru": "сапоги",
+      "en": "boots"
+    },
+    {
+      "id": "shopping-clothes-009",
+      "kk": "баскиім",
+      "ru": "головной убор",
+      "en": "headwear"
+    },
+    {
+      "id": "shopping-clothes-010",
+      "kk": "қолғап",
+      "ru": "перчатки",
+      "en": "gloves"
+    },
+    {
+      "id": "shopping-clothes-011",
+      "kk": "орамал",
+      "ru": "платок",
+      "en": "scarf"
+    },
+    {
+      "id": "shopping-clothes-012",
+      "kk": "өлшем",
+      "ru": "размер",
+      "en": "size"
+    },
+    {
+      "id": "shopping-clothes-013",
+      "kk": "түс",
+      "ru": "цвет",
+      "en": "colour"
+    },
+    {
+      "id": "shopping-clothes-014",
+      "kk": "сапа",
+      "ru": "качество",
+      "en": "quality"
+    },
+    {
+      "id": "shopping-clothes-015",
+      "kk": "баға",
+      "ru": "цена; оценка",
+      "en": "price; grade"
+    },
+    {
+      "id": "shopping-clothes-016",
+      "kk": "арзан",
+      "ru": "дешёвый",
+      "en": "cheap"
+    },
+    {
+      "id": "shopping-clothes-017",
+      "kk": "қымбат",
+      "ru": "дорогой",
+      "en": "expensive"
+    },
+    {
+      "id": "shopping-clothes-018",
+      "kk": "ыңғайлы",
+      "ru": "удобный",
+      "en": "comfortable"
+    },
+    {
+      "id": "shopping-clothes-019",
+      "kk": "жарасу",
+      "ru": "подходить; идти (об одежде)",
+      "en": "to suit"
+    },
+    {
+      "id": "shopping-clothes-020",
+      "kk": "киіп көру",
+      "ru": "примерять",
+      "en": "to try on"
+    },
+    {
+      "id": "shopping-clothes-021",
+      "kk": "сатып алу",
+      "ru": "покупать",
+      "en": "to buy"
+    },
+    {
+      "id": "shopping-clothes-022",
+      "kk": "сату",
+      "ru": "продавать",
+      "en": "to sell"
+    },
+    {
+      "id": "shopping-clothes-023",
+      "kk": "сауда жасау",
+      "ru": "совершать покупки",
+      "en": "to shop"
+    },
+    {
+      "id": "shopping-clothes-024",
+      "kk": "сауда үйі",
+      "ru": "торговый центр",
+      "en": "shopping centre"
+    },
+    {
+      "id": "shopping-clothes-025",
+      "kk": "дүкен",
+      "ru": "магазин",
+      "en": "shop"
+    },
+    {
+      "id": "shopping-clothes-026",
+      "kk": "базар",
+      "ru": "рынок",
+      "en": "market"
+    },
+    {
+      "id": "shopping-clothes-027",
+      "kk": "сатушы",
+      "ru": "продавец",
+      "en": "seller"
+    },
+    {
+      "id": "shopping-clothes-028",
+      "kk": "сатып алушы",
+      "ru": "покупатель",
+      "en": "buyer"
+    },
+    {
+      "id": "shopping-clothes-029",
+      "kk": "жеңілдік",
+      "ru": "скидка",
+      "en": "discount"
+    },
+    {
+      "id": "shopping-clothes-030",
+      "kk": "тапсырыс",
+      "ru": "заказ",
+      "en": "order"
+    },
+    {
+      "id": "shopping-clothes-031",
+      "kk": "тапсырыс беру",
+      "ru": "заказывать",
+      "en": "to place an order"
+    },
+    {
+      "id": "shopping-clothes-032",
+      "kk": "жеткізу",
+      "ru": "доставлять",
+      "en": "to deliver"
+    },
+    {
+      "id": "shopping-clothes-033",
+      "kk": "төлеу",
+      "ru": "платить",
+      "en": "to pay"
+    },
+    {
+      "id": "shopping-clothes-034",
+      "kk": "қолма-қол ақша",
+      "ru": "наличные деньги",
+      "en": "cash"
+    },
+    {
+      "id": "shopping-clothes-035",
+      "kk": "қайтару",
+      "ru": "возвращать",
+      "en": "to return"
+    },
+    {
+      "id": "shopping-clothes-036",
+      "kk": "айырбастау",
+      "ru": "обменивать",
+      "en": "to exchange"
+    },
+    {
+      "id": "shopping-clothes-037",
+      "kk": "қолдану",
+      "ru": "использовать",
+      "en": "to use"
+    },
+    {
+      "id": "shopping-clothes-038",
+      "kk": "қарау",
+      "ru": "смотреть; обращать внимание",
+      "en": "to look; pay attention"
+    },
+    {
+      "id": "shopping-clothes-039",
+      "kk": "жиі",
+      "ru": "часто",
+      "en": "often"
+    },
+    {
+      "id": "shopping-clothes-040",
+      "kk": "сирек",
+      "ru": "редко",
+      "en": "rarely"
+    }
+  ]
+}

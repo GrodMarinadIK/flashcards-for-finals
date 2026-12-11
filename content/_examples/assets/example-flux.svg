@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" fill="none" stroke="currentColor" stroke-width="2">
+  <!-- Rules: viewBox, currentColor only, no width/height, no scripts, no external files or fonts. -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="currentColor" stroke="none"/>
+    </marker>
+  </defs>
+  <path d="M100 20 140 40v80l-40-20z" fill="currentColor" fill-opacity=".12"/>
+  <!-- One path per line: a marker is drawn only at the end of a path. -->
+  <path d="M20 45H210" marker-end="url(#arrow)"/>
+  <path d="M20 70H210" marker-end="url(#arrow)"/>
+  <path d="M20 95H210" marker-end="url(#arrow)"/>
+  <text x="206" y="35" fill="currentColor" stroke="none" font-size="16" font-style="italic">E</text>
+  <text x="112" y="132" fill="currentColor" stroke="none" font-size="16" font-style="italic">S</text>
+</svg>

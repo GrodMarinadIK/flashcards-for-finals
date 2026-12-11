@@ -1,0 +1,361 @@
+{
+  "id": "induction",
+  "title": "Electromagnetic Induction and Maxwell’s Equations",
+  "description": "Physics I — Week 13. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-13"
+  ],
+  "cards": [
+    {
+      "id": "induction-induction",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electromagnetic induction."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Generation of EMF by changing magnetic flux linkage; closed conducting path permits induced current."
+        }
+      ],
+      "tags": [
+        "definition",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-faraday",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Faraday’s law for N identical turns."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal E=-N\\frac{d\\Phi_B}{dt}"
+        },
+        {
+          "type": "text",
+          "value": "EMF in volts; ΦB flux per turn in Wb; N turns; orientation consistent with surface normal."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-flux-change",
+      "front": [
+        {
+          "type": "text",
+          "value": "What can change magnetic flux through a loop?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Changing field magnitude, loop area, orientation, or spatial position in a nonuniform field."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-lenz",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Lenz’s law."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Induced current produces a magnetic field opposing the change in flux, not necessarily the original field."
+        },
+        {
+          "type": "svg",
+          "src": "assets/lenz.svg",
+          "alt": "lenz"
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why is the negative sign in Faraday’s law necessary?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "It expresses Lenz’s law: induced effects resist the flux change, consistent with energy conservation."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-magnet",
+      "front": [
+        {
+          "type": "text",
+          "value": "A north pole approaches a conducting loop. Which pole forms on the near face?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "North, opposing approach; when north pole recedes, near face becomes south, opposing recession."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-motional",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give motional EMF of straight rod moving in magnetic field."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal E=\\int(\\vec v\\times\\vec B)\\cdot d\\vec l"
+        },
+        {
+          "type": "text",
+          "value": "Rod, velocity and uniform B mutually perpendicular; magnitude Blv."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "induction-rotating",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive EMF of N-turn coil rotating uniformly in uniform B."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal E=NBA\\omega\\sin(\\omega t)"
+        },
+        {
+          "type": "text",
+          "value": "Flux linkage NBA cos(ωt); differentiate."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "induction-eddy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define eddy currents."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Circulating induced currents in bulk conductors; cause heating and magnetic braking."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "induction-lamination",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why laminate transformer cores?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Insulated thin layers interrupt large eddy-current paths and reduce Joule losses."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "induction-maxwell-electric",
+      "front": [
+        {
+          "type": "text",
+          "value": "Gauss’s electric law in differential form?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\nabla\\cdot\\vec E=\\rho_q/\\varepsilon_0"
+        },
+        {
+          "type": "text",
+          "value": "ρq charge density in C/m³."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "induction-maxwell-magnetic",
+      "front": [
+        {
+          "type": "text",
+          "value": "Gauss’s magnetic law in differential form?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\nabla\\cdot\\vec B=0"
+        },
+        {
+          "type": "text",
+          "value": "Magnetic field has zero divergence."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "induction-maxwell-faraday",
+      "front": [
+        {
+          "type": "text",
+          "value": "Faraday’s law in differential form?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\nabla\\times\\vec E=-\\partial\\vec B/\\partial t"
+        },
+        {
+          "type": "text",
+          "value": "Time-varying magnetic field produces circulating electric field."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "induction-maxwell-ampere",
+      "front": [
+        {
+          "type": "text",
+          "value": "Ampère–Maxwell law in differential form?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\nabla\\times\\vec B=\\mu_0\\vec J+\\mu_0\\varepsilon_0\\partial\\vec E/\\partial t"
+        },
+        {
+          "type": "text",
+          "value": "J conduction current density; vacuum SI form."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "induction-waves",
+      "front": [
+        {
+          "type": "text",
+          "value": "What speed follows from source-free Maxwell equations?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "c=1/\\sqrt{\\mu_0\\varepsilon_0}"
+        },
+        {
+          "type": "text",
+          "value": "Vacuum electromagnetic waves travel at c ≈ 3 × 10⁸ m/s."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "induction-calc-faraday",
+      "front": [
+        {
+          "type": "text",
+          "value": "Flux per turn falls from 0.04 Wb to 0.01 Wb in 0.1 s for 50 turns. Find average EMF magnitude."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "15 V."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    },
+    {
+      "id": "induction-calc-motional",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 0.5 m rod moves at 4 m/s perpendicular to 0.2 T, with rod perpendicular to both. Find EMF."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "0.4 V."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

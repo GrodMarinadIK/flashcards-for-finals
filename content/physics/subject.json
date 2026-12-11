@@ -1,0 +1,6 @@
+{
+  "id": "physics",
+  "title": { "en": "Physics", "kk": "Физика", "ru": "Физика" },
+  "icon": "⚛️",
+  "order": 1
+}

@@ -1,0 +1,558 @@
+{
+  "id": "capacitors-current",
+  "title": "Conductors, Capacitors and Electric Current",
+  "description": "Physics I — Week 9. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-9"
+  ],
+  "cards": [
+    {
+      "id": "capacitors-current-conductor",
+      "front": [
+        {
+          "type": "text",
+          "value": "What characterizes a conductor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Mobile charge carriers; metals conduct via electrons, electrolytes via ions."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "capacitors-current-equilibrium",
+      "front": [
+        {
+          "type": "text",
+          "value": "What are properties of a conductor in electrostatic equilibrium?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "E = 0 inside conducting material, constant potential, excess charge on surface, external field normal to surface."
+        }
+      ],
+      "tags": [
+        "conditions",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-insulator",
+      "front": [
+        {
+          "type": "text",
+          "value": "What characterizes an insulator in an electric field?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Charges are bound; polarization can reduce internal field but need not cancel it."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "capacitors-current-capacitor",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define a capacitor and capacitance."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C=Q/\\Delta V"
+        },
+        {
+          "type": "text",
+          "value": "Two conductors separated by insulation; C is charge magnitude per voltage difference, scalar in farads (C/V)."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-plate",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive parallel-plate capacitance."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C=\\varepsilon A/d"
+        },
+        {
+          "type": "text",
+          "value": "Neglect fringing; E = Q/(εA), ΔV = Ed. Thus C = εA/d."
+        },
+        {
+          "type": "svg",
+          "src": "assets/capacitor.svg",
+          "alt": "capacitor"
+        }
+      ],
+      "tags": [
+        "derivation",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-cylindrical",
+      "front": [
+        {
+          "type": "text",
+          "value": "Capacitance of long coaxial cylindrical capacitor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C=2\\pi\\varepsilon l/\\ln(b/a)"
+        },
+        {
+          "type": "text",
+          "value": "Inner radius a, outer b, length l; negligible end effects."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-spherical",
+      "front": [
+        {
+          "type": "text",
+          "value": "Capacitance of concentric spherical capacitor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C=4\\pi\\varepsilon ab/(b-a)"
+        },
+        {
+          "type": "text",
+          "value": "Inner radius a, outer b."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-series",
+      "front": [
+        {
+          "type": "text",
+          "value": "Equivalent capacitance in series?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "1/C_{eq}=\\sum_i1/C_i"
+        },
+        {
+          "type": "text",
+          "value": "Same charge magnitude for initially uncharged series capacitors with floating intermediate nodes; voltages add."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-parallel",
+      "front": [
+        {
+          "type": "text",
+          "value": "Equivalent capacitance in parallel?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C_{eq}=\\sum_i C_i"
+        },
+        {
+          "type": "text",
+          "value": "Same voltage; charges add."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Energy stored in linear capacitor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=\\tfrac12CV^2=Q^2/(2C)=\\tfrac12QV"
+        },
+        {
+          "type": "text",
+          "value": "Scalar, J."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-energy-derive",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive capacitor energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=\\int_0^Q(q/C)dq=Q^2/(2C)"
+        },
+        {
+          "type": "text",
+          "value": "Incremental charging work dW = (q/C)dq; integrate from zero charge."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "capacitors-current-energy-density",
+      "front": [
+        {
+          "type": "text",
+          "value": "Electric energy density in linear dielectric?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "u_E=\\tfrac12\\varepsilon E^2"
+        },
+        {
+          "type": "text",
+          "value": "J/m³."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-polarization",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define polarization."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Electric dipole moment per unit volume, vector C/m². Electronic, ionic and orientational mechanisms."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "capacitors-current-permittivity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define relative permittivity."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\varepsilon_r=\\varepsilon/\\varepsilon_0"
+        },
+        {
+          "type": "text",
+          "value": "Dimensionless ratio ε/ε₀; for complete filling of capacitor C/C₀."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "capacitors-current-fixed-charge",
+      "front": [
+        {
+          "type": "text",
+          "value": "What changes when dielectric fills isolated charged capacitor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Q fixed; C increases by εr, voltage and field decrease by εr, stored energy decreases."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "capacitors-current-fixed-voltage",
+      "front": [
+        {
+          "type": "text",
+          "value": "What changes when dielectric fills capacitor connected to ideal battery?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "V fixed; C and Q increase by εr, E unchanged for ideal plates, stored energy increases."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "capacitors-current-breakdown",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define dielectric strength."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Maximum field before electrical breakdown, V/m."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "capacitors-current-current",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electric current."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=dQ/dt"
+        },
+        {
+          "type": "text",
+          "value": "Rate of signed charge flow through oriented cross-section; scalar, ampere = C/s."
+        }
+      ],
+      "tags": [
+        "definition",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-current-direction",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does conventional current relate to electron drift?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Conventional current is direction of positive charge transport; opposite electron drift in metals."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-resistance",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electrical resistance and Ohm’s law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V=IR"
+        },
+        {
+          "type": "text",
+          "value": "R in ohms (Ω = V/A). Ohmic element has constant R at fixed physical conditions."
+        }
+      ],
+      "tags": [
+        "definition",
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-resistivity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Resistance of uniform wire?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "R=\\rho l/A"
+        },
+        {
+          "type": "text",
+          "value": "ρ resistivity in Ω·m, l length, A cross-section; uniform material and temperature."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-power",
+      "front": [
+        {
+          "type": "text",
+          "value": "Electrical power dissipated by resistor?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "P=IV=I^2R=V^2/R"
+        },
+        {
+          "type": "text",
+          "value": "Watt; last two expressions use Ohm’s law."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "capacitors-current-joule",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Joule heating for steady current."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Q_{heat}=I^2Rt"
+        },
+        {
+          "type": "text",
+          "value": "Thermal energy in J."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "capacitors-current-emf",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electromotive force."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal E=W_{source}/q"
+        },
+        {
+          "type": "text",
+          "value": "Work by source non-electrostatic forces per unit charge; scalar in volts, not a mechanical force."
+        }
+      ],
+      "tags": [
+        "definition",
+        "exam"
+      ]
+    },
+    {
+      "id": "capacitors-current-calc-cap",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 4 μF capacitor is charged to 12 V. Find charge and energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "48 μC; 288 μJ."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "capacitors-current-calc-current",
+      "front": [
+        {
+          "type": "text",
+          "value": "How much charge crosses a section in 40 s at 30 μA?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "1.2 mC, approximately 7.49 × 10¹⁵ elementary charges."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    }
+  ]
+}

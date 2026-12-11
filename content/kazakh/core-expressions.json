@@ -1,0 +1,408 @@
+{
+  "id": "core-expressions",
+  "title": "Негізгі сөздер — Базовые слова и конструкции",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "core-expressions-001",
+      "kk": "тіпті",
+      "ru": "даже",
+      "en": "even"
+    },
+    {
+      "id": "core-expressions-002",
+      "kk": "әлде",
+      "ru": "или (в вопросе)",
+      "en": "or (in a question)"
+    },
+    {
+      "id": "core-expressions-003",
+      "kk": "әлі",
+      "ru": "ещё; до сих пор",
+      "en": "still; yet"
+    },
+    {
+      "id": "core-expressions-004",
+      "kk": "немесе",
+      "ru": "или",
+      "en": "or"
+    },
+    {
+      "id": "core-expressions-005",
+      "kk": "және",
+      "ru": "и",
+      "en": "and"
+    },
+    {
+      "id": "core-expressions-006",
+      "kk": "бірақ",
+      "ru": "но",
+      "en": "but"
+    },
+    {
+      "id": "core-expressions-007",
+      "kk": "алайда",
+      "ru": "однако",
+      "en": "however"
+    },
+    {
+      "id": "core-expressions-008",
+      "kk": "сондықтан",
+      "ru": "поэтому",
+      "en": "therefore"
+    },
+    {
+      "id": "core-expressions-009",
+      "kk": "өйткені",
+      "ru": "потому что",
+      "en": "because"
+    },
+    {
+      "id": "core-expressions-010",
+      "kk": "егер",
+      "ru": "если",
+      "en": "if"
+    },
+    {
+      "id": "core-expressions-011",
+      "kk": "әрқашан",
+      "ru": "всегда",
+      "en": "always"
+    },
+    {
+      "id": "core-expressions-012",
+      "kk": "ешқашан",
+      "ru": "никогда",
+      "en": "never"
+    },
+    {
+      "id": "core-expressions-013",
+      "kk": "кейде",
+      "ru": "иногда",
+      "en": "sometimes"
+    },
+    {
+      "id": "core-expressions-014",
+      "kk": "әдетте",
+      "ru": "обычно",
+      "en": "usually"
+    },
+    {
+      "id": "core-expressions-015",
+      "kk": "күн сайын",
+      "ru": "каждый день",
+      "en": "every day"
+    },
+    {
+      "id": "core-expressions-016",
+      "kk": "бүгін",
+      "ru": "сегодня",
+      "en": "today"
+    },
+    {
+      "id": "core-expressions-017",
+      "kk": "кеше",
+      "ru": "вчера",
+      "en": "yesterday"
+    },
+    {
+      "id": "core-expressions-018",
+      "kk": "ертең",
+      "ru": "завтра",
+      "en": "tomorrow"
+    },
+    {
+      "id": "core-expressions-019",
+      "kk": "бұрын",
+      "ru": "раньше",
+      "en": "before"
+    },
+    {
+      "id": "core-expressions-020",
+      "kk": "кейін",
+      "ru": "после; потом",
+      "en": "after; later"
+    },
+    {
+      "id": "core-expressions-021",
+      "kk": "дейін",
+      "ru": "до",
+      "en": "until; before"
+    },
+    {
+      "id": "core-expressions-022",
+      "kk": "бері",
+      "ru": "с (момента времени)",
+      "en": "since"
+    },
+    {
+      "id": "core-expressions-023",
+      "kk": "гөрі",
+      "ru": "чем (при сравнении)",
+      "en": "than"
+    },
+    {
+      "id": "core-expressions-024",
+      "kk": "туралы",
+      "ru": "о; об",
+      "en": "about"
+    },
+    {
+      "id": "core-expressions-025",
+      "kk": "үшін",
+      "ru": "для; ради",
+      "en": "for"
+    },
+    {
+      "id": "core-expressions-026",
+      "kk": "арқылы",
+      "ru": "через; посредством",
+      "en": "through; by means of"
+    },
+    {
+      "id": "core-expressions-027",
+      "kk": "сияқты",
+      "ru": "как; подобно",
+      "en": "like"
+    },
+    {
+      "id": "core-expressions-028",
+      "kk": "барлық",
+      "ru": "весь; все",
+      "en": "all"
+    },
+    {
+      "id": "core-expressions-029",
+      "kk": "әр",
+      "ru": "каждый",
+      "en": "each"
+    },
+    {
+      "id": "core-expressions-030",
+      "kk": "бірнеше",
+      "ru": "несколько",
+      "en": "several"
+    },
+    {
+      "id": "core-expressions-031",
+      "kk": "көптеген",
+      "ru": "многие",
+      "en": "many"
+    },
+    {
+      "id": "core-expressions-032",
+      "kk": "ешкім",
+      "ru": "никто",
+      "en": "nobody"
+    },
+    {
+      "id": "core-expressions-033",
+      "kk": "біреу",
+      "ru": "кто-то; один человек",
+      "en": "someone; one person"
+    },
+    {
+      "id": "core-expressions-034",
+      "kk": "бір нәрсе",
+      "ru": "что-то",
+      "en": "something"
+    },
+    {
+      "id": "core-expressions-035",
+      "kk": "қандай",
+      "ru": "какой",
+      "en": "what kind of"
+    },
+    {
+      "id": "core-expressions-036",
+      "kk": "қайсы",
+      "ru": "который из",
+      "en": "which"
+    },
+    {
+      "id": "core-expressions-037",
+      "kk": "қанша",
+      "ru": "сколько",
+      "en": "how much; how many"
+    },
+    {
+      "id": "core-expressions-038",
+      "kk": "неше",
+      "ru": "сколько (счёт)",
+      "en": "how many"
+    },
+    {
+      "id": "core-expressions-039",
+      "kk": "неліктен",
+      "ru": "почему",
+      "en": "why"
+    },
+    {
+      "id": "core-expressions-040",
+      "kk": "қалай",
+      "ru": "как",
+      "en": "how"
+    },
+    {
+      "id": "core-expressions-041",
+      "kk": "қашан",
+      "ru": "когда",
+      "en": "when"
+    },
+    {
+      "id": "core-expressions-042",
+      "kk": "қайда",
+      "ru": "куда; где",
+      "en": "where"
+    },
+    {
+      "id": "core-expressions-043",
+      "kk": "қайдан",
+      "ru": "откуда",
+      "en": "from where"
+    },
+    {
+      "id": "core-expressions-044",
+      "kk": "кімнің",
+      "ru": "чей",
+      "en": "whose"
+    },
+    {
+      "id": "core-expressions-045",
+      "kk": "мүмкін",
+      "ru": "возможно",
+      "en": "possibly"
+    },
+    {
+      "id": "core-expressions-046",
+      "kk": "қажет",
+      "ru": "необходимо",
+      "en": "necessary"
+    },
+    {
+      "id": "core-expressions-047",
+      "kk": "керек",
+      "ru": "нужно",
+      "en": "needed"
+    },
+    {
+      "id": "core-expressions-048",
+      "kk": "тиіс",
+      "ru": "должен",
+      "en": "must"
+    },
+    {
+      "id": "core-expressions-049",
+      "kk": "болады",
+      "ru": "можно; бывает",
+      "en": "can; is possible"
+    },
+    {
+      "id": "core-expressions-050",
+      "kk": "болмайды",
+      "ru": "нельзя; не бывает",
+      "en": "not allowed; impossible"
+    },
+    {
+      "id": "core-expressions-051",
+      "kk": "жату",
+      "ru": "лежать; относиться",
+      "en": "to lie; belong to"
+    },
+    {
+      "id": "core-expressions-052",
+      "kk": "меңзеу",
+      "ru": "иметь в виду; намекать",
+      "en": "to mean; imply"
+    },
+    {
+      "id": "core-expressions-053",
+      "kk": "білдіру",
+      "ru": "выражать; означать",
+      "en": "to express; signify"
+    },
+    {
+      "id": "core-expressions-054",
+      "kk": "қолдау көрсету",
+      "ru": "оказывать поддержку",
+      "en": "to provide support"
+    },
+    {
+      "id": "core-expressions-055",
+      "kk": "көңіл бөлу",
+      "ru": "уделять внимание",
+      "en": "to pay attention"
+    },
+    {
+      "id": "core-expressions-056",
+      "kk": "үлес қосу",
+      "ru": "вносить вклад",
+      "en": "to contribute"
+    },
+    {
+      "id": "core-expressions-057",
+      "kk": "әсер ету",
+      "ru": "воздействовать",
+      "en": "to affect"
+    },
+    {
+      "id": "core-expressions-058",
+      "kk": "ықпал ету",
+      "ru": "оказывать влияние",
+      "en": "to influence"
+    },
+    {
+      "id": "core-expressions-059",
+      "kk": "дүйсенбі",
+      "ru": "понедельник",
+      "en": "Monday"
+    },
+    {
+      "id": "core-expressions-060",
+      "kk": "сейсенбі",
+      "ru": "вторник",
+      "en": "Tuesday"
+    },
+    {
+      "id": "core-expressions-061",
+      "kk": "сәрсенбі",
+      "ru": "среда",
+      "en": "Wednesday"
+    },
+    {
+      "id": "core-expressions-062",
+      "kk": "бейсенбі",
+      "ru": "четверг",
+      "en": "Thursday"
+    },
+    {
+      "id": "core-expressions-063",
+      "kk": "жұма",
+      "ru": "пятница",
+      "en": "Friday"
+    },
+    {
+      "id": "core-expressions-064",
+      "kk": "сенбі",
+      "ru": "суббота",
+      "en": "Saturday"
+    },
+    {
+      "id": "core-expressions-065",
+      "kk": "жексенбі",
+      "ru": "воскресенье",
+      "en": "Sunday"
+    }
+  ]
+}

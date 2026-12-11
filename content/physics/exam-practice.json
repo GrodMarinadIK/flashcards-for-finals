@@ -1,0 +1,397 @@
+{
+  "id": "exam-practice",
+  "title": "Exam Practice: Electricity and Magnetism",
+  "description": "Physics I — Exam practice. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "exam-practice"
+  ],
+  "cards": [
+    {
+      "id": "exam-practice-vector-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "How can Coulomb forces be computed without guessing angles?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F_i=kq_i\\sum_{j\\ne i}q_j\\frac{\\vec r_i-\\vec r_j}{\\lvert \\vec r_i-\\vec r_j\\rvert^3}"
+        },
+        {
+          "type": "text",
+          "value": "Assign Cartesian coordinates to charges, use signed charge products and displacement vectors, sum components, compute magnitude and direction."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "exam-practice-triangle",
+      "front": [
+        {
+          "type": "text",
+          "value": "Three identical positive charges q occupy equilateral triangle side a. Find net force on one."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F=\\sqrt3 kq^2/a^2"
+        },
+        {
+          "type": "text",
+          "value": "Two equal forces at 60°; resultant along outward angle bisector."
+        },
+        {
+          "type": "svg",
+          "src": "assets/triangle.svg",
+          "alt": "triangle"
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-right-triangle",
+      "front": [
+        {
+          "type": "text",
+          "value": "Positive q at origin, +q at (a,0) and +q at (0,a). Find net force on origin charge."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=-\\frac{kq^2}{a^2}(\\hat x+\\hat y)"
+        },
+        {
+          "type": "text",
+          "value": "Both components negative, magnitude √2 kq²/a²."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-square-three",
+      "front": [
+        {
+          "type": "text",
+          "value": "Three identical +q charges at (0,0), (a,0), (0,a). Find force on (a,0)."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=\\frac{kq^2}{a^2}\\left[(1+\\frac1{2\\sqrt2})\\hat x-\\frac1{2\\sqrt2}\\hat y\\right]"
+        },
+        {
+          "type": "text",
+          "value": "One repulsion along +x, one along diagonal (+x,−y)."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-square-four",
+      "front": [
+        {
+          "type": "text",
+          "value": "Four identical positive charges q at square vertices, side a. Find net force on one."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F=\\frac{kq^2}{a^2}(\\sqrt2+\\tfrac12)"
+        },
+        {
+          "type": "text",
+          "value": "Two adjacent forces and one diagonal force, outward along diagonal."
+        },
+        {
+          "type": "svg",
+          "src": "assets/square.svg",
+          "alt": "square"
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-field-zero",
+      "front": [
+        {
+          "type": "text",
+          "value": "Two equal positive charges at x = ±a. What are E and V at origin?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "E = 0 by symmetry; V = 2kq/a with zero at infinity."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "exam-practice-rod",
+      "front": [
+        {
+          "type": "text",
+          "value": "Uniform rod length L, total charge Q. Find axial field magnitude at distance a from nearest end."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E=k\\lvert Q\\rvert/[a(a+L)]"
+        },
+        {
+          "type": "text",
+          "value": "Integrate k(Q/L)dx/x² from a to a+L; for positive Q points away from rod."
+        }
+      ],
+      "tags": [
+        "exam",
+        "derivation"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-vector",
+      "front": [
+        {
+          "type": "text",
+          "value": "How compute field of an infinite wire along +z at arbitrary point in xy-plane?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec B=\\frac{\\mu_0 I}{2\\pi(dx^2+dy^2)}(-dy\\hat x+dx\\hat y)"
+        },
+        {
+          "type": "text",
+          "value": "Let displacement from wire be (dx,dy). Use right-hand rotation of displacement; signed I accounts for reversed current."
+        }
+      ],
+      "tags": [
+        "exam",
+        "formula"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-mid-same",
+      "front": [
+        {
+          "type": "text",
+          "value": "Two parallel wires carry equal currents in same direction. Find B at midpoint."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Zero: equal magnitudes and opposite directions."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-mid-opposite",
+      "front": [
+        {
+          "type": "text",
+          "value": "Two parallel wires separated by d carry equal opposite currents I. Find midpoint field magnitude."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B=2\\mu_0 I/(\\pi d)"
+        },
+        {
+          "type": "text",
+          "value": "Fields reinforce; each is μ₀I/(πd)."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-right-triangle",
+      "front": [
+        {
+          "type": "text",
+          "value": "Wires at (a,0) and (0,a), each carrying I out of page. Find B at origin."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec B=\\frac{\\mu_0 I}{2\\pi a}(\\hat x-\\hat y)"
+        },
+        {
+          "type": "text",
+          "value": "First contribution along −y, second along +x; equal magnitudes and perpendicular."
+        },
+        {
+          "type": "svg",
+          "src": "assets/wire-triangle.svg",
+          "alt": "wire triangle"
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-right-opposite",
+      "front": [
+        {
+          "type": "text",
+          "value": "Same geometry, but wire at (0,a) carries I into page. Find B at origin."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec B=-\\frac{\\mu_0 I}{2\\pi a}(\\hat x+\\hat y)"
+        },
+        {
+          "type": "text",
+          "value": "Both components negative; magnitude unchanged from equal-current case."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-wire-exterior",
+      "front": [
+        {
+          "type": "text",
+          "value": "Two wires at x = 0 and x = d carry equal currents +I along z. Find B at x = 2d."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B=3\\mu_0 I/(4\\pi d)"
+        },
+        {
+          "type": "text",
+          "value": "Both contributions +y; distances 2d and d."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-flux-angle",
+      "front": [
+        {
+          "type": "text",
+          "value": "A loop plane is at 30° to uniform B. What angle belongs in BA cos θ?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "60° between B and normal; flux magnitude BA/2."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "exam-practice-current-orbit",
+      "front": [
+        {
+          "type": "text",
+          "value": "Charge q completes circular motion at angular speed ω. Find average current magnitude."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=\\lvert q\\rvert\\omega/(2\\pi)"
+        },
+        {
+          "type": "text",
+          "value": "Charge per period; direction follows positive charge motion or opposite negative charge motion."
+        }
+      ],
+      "tags": [
+        "exam",
+        "calculation"
+      ]
+    },
+    {
+      "id": "exam-practice-capacitor-dc",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is current through an ideal capacitor after DC steady state is reached?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Zero; capacitor can retain nonzero voltage and charge."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "exam-practice-units",
+      "front": [
+        {
+          "type": "text",
+          "value": "Convert 2 μC, 5 mT and 3 cm to SI."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "2 × 10⁻⁶ C, 5 × 10⁻³ T, 0.03 m."
+        }
+      ],
+      "tags": [
+        "exam",
+        "units"
+      ]
+    }
+  ]
+}

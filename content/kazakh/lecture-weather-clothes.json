@@ -1,0 +1,385 @@
+{
+  "id": "lecture-weather-clothes",
+  "title": "Ауа райы және киім — Погода и одежда",
+  "description": "Недели 5–6: Жыл мезгілдері, Киім, Талғам",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-weather-clothes-001",
+      "kk": "ашық",
+      "ru": "ясный, открытый",
+      "en": "clear, open"
+    },
+    {
+      "id": "lecture-weather-clothes-002",
+      "kk": "жаңбырлы",
+      "ru": "дождливый",
+      "en": "rainy"
+    },
+    {
+      "id": "lecture-weather-clothes-003",
+      "kk": "қарлы",
+      "ru": "снежный",
+      "en": "snowy"
+    },
+    {
+      "id": "lecture-weather-clothes-004",
+      "kk": "желді",
+      "ru": "ветреный",
+      "en": "windy"
+    },
+    {
+      "id": "lecture-weather-clothes-005",
+      "kk": "жауып тұр",
+      "ru": "идёт (дождь или снег)",
+      "en": "is falling (rain or snow)"
+    },
+    {
+      "id": "lecture-weather-clothes-006",
+      "kk": "соғып тұр",
+      "ru": "дует",
+      "en": "is blowing"
+    },
+    {
+      "id": "lecture-weather-clothes-007",
+      "kk": "еріп жатыр",
+      "ru": "тает",
+      "en": "is melting"
+    },
+    {
+      "id": "lecture-weather-clothes-008",
+      "kk": "жылып келеді",
+      "ru": "становится теплее",
+      "en": "is getting warmer"
+    },
+    {
+      "id": "lecture-weather-clothes-009",
+      "kk": "суытып барады",
+      "ru": "становится холоднее",
+      "en": "is getting colder"
+    },
+    {
+      "id": "lecture-weather-clothes-010",
+      "kk": "әдемі",
+      "ru": "красивый",
+      "en": "beautiful"
+    },
+    {
+      "id": "lecture-weather-clothes-011",
+      "kk": "тік",
+      "ru": "прямой",
+      "en": "straight"
+    },
+    {
+      "id": "lecture-weather-clothes-012",
+      "kk": "сәнді",
+      "ru": "модный",
+      "en": "fashionable"
+    },
+    {
+      "id": "lecture-weather-clothes-013",
+      "kk": "қарапайым",
+      "ru": "простой",
+      "en": "simple"
+    },
+    {
+      "id": "lecture-weather-clothes-014",
+      "kk": "жұқа",
+      "ru": "тонкий",
+      "en": "thin"
+    },
+    {
+      "id": "lecture-weather-clothes-015",
+      "kk": "заманауи",
+      "ru": "современный",
+      "en": "modern"
+    },
+    {
+      "id": "lecture-weather-clothes-016",
+      "kk": "қалың",
+      "ru": "толстый, плотный",
+      "en": "thick"
+    },
+    {
+      "id": "lecture-weather-clothes-017",
+      "kk": "жеңіл",
+      "ru": "лёгкий",
+      "en": "light"
+    },
+    {
+      "id": "lecture-weather-clothes-018",
+      "kk": "сапалы",
+      "ru": "качественный",
+      "en": "high-quality"
+    },
+    {
+      "id": "lecture-weather-clothes-019",
+      "kk": "жұмсақ",
+      "ru": "мягкий",
+      "en": "soft"
+    },
+    {
+      "id": "lecture-weather-clothes-020",
+      "kk": "кең",
+      "ru": "широкий, свободный",
+      "en": "wide, loose"
+    },
+    {
+      "id": "lecture-weather-clothes-021",
+      "kk": "тар",
+      "ru": "узкий, тесный",
+      "en": "narrow, tight"
+    },
+    {
+      "id": "lecture-weather-clothes-022",
+      "kk": "қысқа",
+      "ru": "короткий",
+      "en": "short"
+    },
+    {
+      "id": "lecture-weather-clothes-023",
+      "kk": "ұзын",
+      "ru": "длинный",
+      "en": "long"
+    },
+    {
+      "id": "lecture-weather-clothes-024",
+      "kk": "қынамалы",
+      "ru": "приталенный",
+      "en": "fitted"
+    },
+    {
+      "id": "lecture-weather-clothes-025",
+      "kk": "қоңыр",
+      "ru": "коричневый",
+      "en": "brown"
+    },
+    {
+      "id": "lecture-weather-clothes-026",
+      "kk": "сұр",
+      "ru": "серый",
+      "en": "gray"
+    },
+    {
+      "id": "lecture-weather-clothes-027",
+      "kk": "қызғылт",
+      "ru": "розоватый",
+      "en": "pinkish"
+    },
+    {
+      "id": "lecture-weather-clothes-028",
+      "kk": "көгілдір",
+      "ru": "голубой",
+      "en": "light blue"
+    },
+    {
+      "id": "lecture-weather-clothes-029",
+      "kk": "күлгін",
+      "ru": "фиолетовый",
+      "en": "purple"
+    },
+    {
+      "id": "lecture-weather-clothes-030",
+      "kk": "көкшіл",
+      "ru": "синеватый",
+      "en": "bluish"
+    },
+    {
+      "id": "lecture-weather-clothes-031",
+      "kk": "сарғыш",
+      "ru": "желтоватый",
+      "en": "yellowish"
+    },
+    {
+      "id": "lecture-weather-clothes-032",
+      "kk": "ақшыл",
+      "ru": "беловатый, светлый",
+      "en": "whitish"
+    },
+    {
+      "id": "lecture-weather-clothes-033",
+      "kk": "қарақоңыр",
+      "ru": "тёмно-коричневый",
+      "en": "dark brown"
+    },
+    {
+      "id": "lecture-weather-clothes-034",
+      "kk": "кию",
+      "ru": "надевать, носить",
+      "en": "wear, put on"
+    },
+    {
+      "id": "lecture-weather-clothes-035",
+      "kk": "шешу",
+      "ru": "снимать одежду; решать",
+      "en": "take off; solve"
+    },
+    {
+      "id": "lecture-weather-clothes-036",
+      "kk": "шешіну",
+      "ru": "раздеваться",
+      "en": "undress"
+    },
+    {
+      "id": "lecture-weather-clothes-037",
+      "kk": "жуу",
+      "ru": "мыть, стирать",
+      "en": "wash"
+    },
+    {
+      "id": "lecture-weather-clothes-038",
+      "kk": "үтіктеу",
+      "ru": "гладить утюгом",
+      "en": "iron"
+    },
+    {
+      "id": "lecture-weather-clothes-039",
+      "kk": "ілу",
+      "ru": "вешать",
+      "en": "hang"
+    },
+    {
+      "id": "lecture-weather-clothes-040",
+      "kk": "бүктеу",
+      "ru": "складывать",
+      "en": "fold"
+    },
+    {
+      "id": "lecture-weather-clothes-041",
+      "kk": "тігу",
+      "ru": "шить",
+      "en": "sew"
+    },
+    {
+      "id": "lecture-weather-clothes-042",
+      "kk": "жамау",
+      "ru": "латать",
+      "en": "patch"
+    },
+    {
+      "id": "lecture-weather-clothes-043",
+      "kk": "тоқу",
+      "ru": "вязать",
+      "en": "knit"
+    },
+    {
+      "id": "lecture-weather-clothes-044",
+      "kk": "пішу",
+      "ru": "кроить",
+      "en": "cut fabric"
+    },
+    {
+      "id": "lecture-weather-clothes-045",
+      "kk": "үйлесу",
+      "ru": "сочетаться",
+      "en": "match"
+    },
+    {
+      "id": "lecture-weather-clothes-046",
+      "kk": "тігінші",
+      "ru": "портной",
+      "en": "tailor"
+    },
+    {
+      "id": "lecture-weather-clothes-047",
+      "kk": "ілгіш",
+      "ru": "вешалка",
+      "en": "hanger"
+    },
+    {
+      "id": "lecture-weather-clothes-048",
+      "kk": "суырма",
+      "ru": "выдвижной ящик",
+      "en": "drawer"
+    },
+    {
+      "id": "lecture-weather-clothes-049",
+      "kk": "бәтеңке",
+      "ru": "ботинок",
+      "en": "boot, shoe"
+    },
+    {
+      "id": "lecture-weather-clothes-050",
+      "kk": "сулық",
+      "ru": "дождевик, плащ",
+      "en": "raincoat"
+    },
+    {
+      "id": "lecture-weather-clothes-051",
+      "kk": "шолақ шалбар",
+      "ru": "шорты",
+      "en": "shorts"
+    },
+    {
+      "id": "lecture-weather-clothes-052",
+      "kk": "шұлық",
+      "ru": "носки",
+      "en": "socks"
+    },
+    {
+      "id": "lecture-weather-clothes-053",
+      "kk": "құлақшын",
+      "ru": "шапка с ушами",
+      "en": "earflap hat"
+    },
+    {
+      "id": "lecture-weather-clothes-054",
+      "kk": "талғам",
+      "ru": "вкус, предпочтение",
+      "en": "taste"
+    },
+    {
+      "id": "lecture-weather-clothes-055",
+      "kk": "талғаммен киіну",
+      "ru": "одеваться со вкусом",
+      "en": "dress tastefully"
+    },
+    {
+      "id": "lecture-weather-clothes-056",
+      "kk": "артықшылық",
+      "ru": "преимущество",
+      "en": "advantage"
+    },
+    {
+      "id": "lecture-weather-clothes-057",
+      "kk": "кемшілік",
+      "ru": "недостаток",
+      "en": "shortcoming"
+    },
+    {
+      "id": "lecture-weather-clothes-058",
+      "kk": "мінез-құлық",
+      "ru": "поведение",
+      "en": "behavior"
+    },
+    {
+      "id": "lecture-weather-clothes-059",
+      "kk": "сырт келбет",
+      "ru": "внешний вид",
+      "en": "appearance"
+    },
+    {
+      "id": "lecture-weather-clothes-060",
+      "kk": "құрметтеу",
+      "ru": "уважать",
+      "en": "respect"
+    },
+    {
+      "id": "lecture-weather-clothes-061",
+      "kk": "ескеру",
+      "ru": "учитывать",
+      "en": "take into account"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "_comment": "A vocabulary deck. Each entry becomes two cards: Kazakh to translation and back.",
+  "id": "example-vocab-module",
+  "title": "Мысал — Vocabulary example",
+  "description": "A Kazakh word list using every optional field",
+  "tags": ["example"],
+  "kind": "vocab",
+  "lang": { "target": "kk", "native": ["ru", "en"] },
+  "cards": [
+    { "id": "mysyq", "kk": "мысық", "ru": "кошка", "en": "cat" },
+    { "id": "it", "kk": "ит", "ru": "собака", "en": "dog" },
+    {
+      "_comment": "Optional fields: example, pos, note, latin, tags.",
+      "id": "qoi",
+      "kk": "қой",
+      "ru": "овца",
+      "en": "sheep",
+      "latin": "qoi",
+      "pos": "noun",
+      "note": "As a verb stem, «қой» also means “to put”.",
+      "tags": ["animals"],
+      "example": {
+        "kk": "Қой ауылда жүр.",
+        "ru": "Овца ходит в ауле.",
+        "en": "The sheep is walking in the village."
+      }
+    }
+  ]
+}

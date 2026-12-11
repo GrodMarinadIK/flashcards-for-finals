@@ -1,0 +1,605 @@
+{
+  "id": "thermal-physics",
+  "title": "Molecular Physics and First Law",
+  "description": "Physics I — Week 5. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-5"
+  ],
+  "cards": [
+    {
+      "id": "thermal-physics-ideal",
+      "front": [
+        {
+          "type": "text",
+          "value": "What assumptions define an ideal gas?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Negligible molecular volume and intermolecular forces except elastic collisions; random thermal motion."
+        }
+      ],
+      "tags": [
+        "definition",
+        "conditions"
+      ]
+    },
+    {
+      "id": "thermal-physics-state",
+      "front": [
+        {
+          "type": "text",
+          "value": "State ideal gas law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "pV=nRT=Nk_BT"
+        },
+        {
+          "type": "text",
+          "value": "p in Pa, V in m³, n in mol, T in K, R = 8.314 J/(mol·K)."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermal-physics-mkt",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate pressure to molecular motion."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "p=\\frac{Nm\\langle v^2\\rangle}{3V}"
+        },
+        {
+          "type": "text",
+          "value": "N molecules of mass m, isotropic velocities, volume V."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-kinetic-temp",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate average translational kinetic energy to temperature."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\tfrac12m\\langle v^2\\rangle=\\tfrac32k_BT"
+        },
+        {
+          "type": "text",
+          "value": "Classical ideal gas; kB = 1.380649 × 10⁻²³ J/K."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-rms",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give RMS molecular speed."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v_{rms}=\\sqrt{3k_BT/m}=\\sqrt{3RT/M}"
+        },
+        {
+          "type": "text",
+          "value": "M is molar mass in kg/mol."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-equipartition",
+      "front": [
+        {
+          "type": "text",
+          "value": "State equipartition theorem."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Each active quadratic degree of freedom contributes kBT/2 per molecule at classical thermal equilibrium."
+        }
+      ],
+      "tags": [
+        "law",
+        "conditions"
+      ]
+    },
+    {
+      "id": "thermal-physics-internal",
+      "front": [
+        {
+          "type": "text",
+          "value": "Internal energy of ideal gas with f active quadratic degrees of freedom?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=\\tfrac f2nRT"
+        },
+        {
+          "type": "text",
+          "value": "Depends only on temperature for fixed composition and constant f."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-maxwell",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give Maxwell–Boltzmann speed density."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "f(v)=4\\pi\\left(\\frac{m}{2\\pi k_BT}\\right)^{3/2}v^2e^{-mv^2/(2k_BT)}"
+        },
+        {
+          "type": "text",
+          "value": "Classical equilibrium gas; v ≥ 0; normalized density in inverse speed units."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-maxwell-shape",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does temperature change the molecular speed distribution?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Higher temperature shifts characteristic speeds upward and broadens distribution; total area remains one."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "thermal-physics-mean-free",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define mean free path for hard-sphere gas."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lambda=\\frac1{\\sqrt2\\pi d^2n_N}"
+        },
+        {
+          "type": "text",
+          "value": "Average distance between collisions; d molecular diameter, nN number density, dilute gas."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-transport",
+      "front": [
+        {
+          "type": "text",
+          "value": "Name three molecular transport phenomena."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Diffusion transports particles, viscosity transports momentum, thermal conduction transports energy."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermal-physics-phase",
+      "front": [
+        {
+          "type": "text",
+          "value": "Name the six phase transitions."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Melting/freezing, vaporization/condensation, sublimation/deposition."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermal-physics-latent",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is latent heat?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Q=mL"
+        },
+        {
+          "type": "text",
+          "value": "Energy transferred during phase change; L specific latent heat in J/kg."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-heat",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish heat, temperature and internal energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Heat is energy transferred due to temperature difference; temperature describes thermal state; internal energy is microscopic energy stored in system."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermal-physics-heat-capacity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define heat capacity and specific heat."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Q=C\\Delta T=mc\\Delta T"
+        },
+        {
+          "type": "text",
+          "value": "Heat capacity J/K; specific heat J/(kg·K); for a specified process without phase change."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give pressure-volume work done by a gas."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=\\int_{V_i}^{V_f}p\\,dV"
+        },
+        {
+          "type": "text",
+          "value": "Quasistatic boundary work; expansion positive, compression negative."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-first",
+      "front": [
+        {
+          "type": "text",
+          "value": "State first law using work done by system convention."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta U=Q-W"
+        },
+        {
+          "type": "text",
+          "value": "Q positive into system, W positive by system; all in J."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermal-physics-isochoric",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe an isochoric ideal-gas process."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Volume constant; no pV work; Q = ΔU = nCVΔT."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-isobaric",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe an isobaric ideal-gas process."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Pressure constant; W = pΔV = nRΔT; Q = nCpΔT."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-isothermal",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe an isothermal ideal-gas process."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=nRT\\ln(V_f/V_i)"
+        },
+        {
+          "type": "text",
+          "value": "Temperature constant; ΔU = 0, Q = W. Reversible work below."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-adiabatic",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe an adiabatic process."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No heat transfer; ΔU = −W. Not necessarily isentropic unless reversible."
+        }
+      ],
+      "tags": [
+        "definition",
+        "conditions"
+      ]
+    },
+    {
+      "id": "thermal-physics-adiabatic-laws",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give reversible adiabatic ideal-gas relations."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "pV^\\gamma=\\mathrm{const},\\quad TV^{\\gamma-1}=\\mathrm{const}"
+        },
+        {
+          "type": "text",
+          "value": "Constant heat capacities, γ = Cp/CV."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-adiabatic-derive",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive pV^γ = constant."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Use nCV dT = −p dV and p = nRT/V. Integrate dT/T = −(γ−1)dV/V, then substitute ideal gas law."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "thermal-physics-adiabatic-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give reversible adiabatic work done by ideal gas."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=\\frac{p_iV_i-p_fV_f}{\\gamma-1}=nC_V(T_i-T_f)"
+        },
+        {
+          "type": "text",
+          "value": "Positive for expansion; γ > 1."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermal-physics-mayer",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Mayer’s relation for ideal gas molar heat capacities."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "C_p-C_V=R"
+        },
+        {
+          "type": "text",
+          "value": "Cp and CV in J/(mol·K)."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermal-physics-pv",
+      "front": [
+        {
+          "type": "text",
+          "value": "Compare isothermal and reversible adiabatic curves on a p–V diagram."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "At the same state the adiabatic curve has steeper negative slope (γ > 1)."
+        },
+        {
+          "type": "svg",
+          "src": "assets/pv-processes.svg",
+          "alt": "pv processes"
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "thermal-physics-calc-gas",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find pressure of 1 mol ideal gas at 300 K in 0.025 m³."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "99.8 kPa."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "thermal-physics-calc-first",
+      "front": [
+        {
+          "type": "text",
+          "value": "Gas absorbs 500 J and does 200 J work. Find ΔU."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "+300 J."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "thermal-physics-calc-isochoric",
+      "front": [
+        {
+          "type": "text",
+          "value": "A monatomic ideal gas of 2 mol warms by 10 K at constant volume. Find heat."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Q=\\tfrac32nR\\Delta T"
+        },
+        {
+          "type": "text",
+          "value": "249.4 J."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

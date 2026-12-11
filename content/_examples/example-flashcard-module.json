@@ -1,0 +1,50 @@
+{
+  "_comment": [
+    "A generic deck. 'id' must match the file name. Keys named _comment are ignored.",
+    "Block types: text (markdown + $inline$ and $$display$$ math), tex (display LaTeX), svg, hint.",
+    "Every LaTeX backslash is doubled, because this is JSON."
+  ],
+  "id": "example-flashcard-module",
+  "title": "Example: every block type",
+  "description": "Shows text, tex, svg, hint and reversible cards",
+  "tags": ["example"],
+  "cards": [
+    {
+      "_comment": "Card ids never change: study progress is saved under them.",
+      "id": "flux-def",
+      "front": [{ "type": "text", "value": "What is the electric flux through a surface $S$?" }],
+      "back": [
+        { "type": "tex", "value": "\\Phi_E = \\iint_S \\vec{E} \\cdot d\\vec{A}" },
+        {
+          "type": "text",
+          "value": "The amount of field passing *through* the surface.\nUnit: $\\mathrm{N \\cdot m^2 / C}$."
+        },
+        {
+          "_comment": "src is relative to the subject folder. alt is required, caption is optional.",
+          "type": "svg",
+          "src": "assets/example-flux.svg",
+          "alt": "Field lines crossing a flat surface",
+          "caption": "Uniform field, flat surface"
+        }
+      ]
+    },
+    {
+      "id": "flux-tilted",
+      "tags": ["formula"],
+      "front": [
+        { "type": "text", "value": "Flux through a flat surface in a uniform field $E$, tilted by $\\theta$?" },
+        { "_comment": "Hidden until the Hint button is tapped.", "type": "hint", "value": "Only the **perpendicular** component counts." }
+      ],
+      "back": [{ "type": "tex", "value": "\\Phi_E = E A \\cos\\theta" }]
+    },
+    {
+      "_comment": "reversible also makes a back-to-front card, tracked separately.",
+      "id": "gauss-law",
+      "reversible": true,
+      "front": [{ "type": "text", "value": "**Gauss's law** (integral form)" }],
+      "back": [
+        { "type": "text", "value": "$$\\oint_S \\vec{E} \\cdot d\\vec{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$$\n\n- $Q_{\\text{enc}}$: charge inside $S$\n- $\\varepsilon_0$: vacuum permittivity" }
+      ]
+    }
+  ]
+}

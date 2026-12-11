@@ -1,0 +1,383 @@
+{
+  "id": "magnetic-fields",
+  "title": "Magnetic Field Sources, Biot–Savart and Ampère’s Law",
+  "description": "Physics I — Week 12. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-12"
+  ],
+  "cards": [
+    {
+      "id": "magnetic-fields-sources",
+      "front": [
+        {
+          "type": "text",
+          "value": "What generates magnetic fields?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Moving charges, currents, magnetized matter and changing electric fields."
+        }
+      ],
+      "tags": [
+        "definition",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-superposition",
+      "front": [
+        {
+          "type": "text",
+          "value": "State magnetic field superposition."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec B=\\sum_i\\vec B_i"
+        },
+        {
+          "type": "text",
+          "value": "Vector sum of contributions from sources."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-biot",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Biot–Savart–Laplace law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "d\\vec B=\\frac{\\mu_0 I}{4\\pi}\\frac{d\\vec l\\times\\hat r}{r^2}"
+        },
+        {
+          "type": "text",
+          "value": "Steady current I; dl along current; r points from current element to observation point; μ₀ ≈ 4π × 10⁻⁷ H/m."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-biot-mag",
+      "front": [
+        {
+          "type": "text",
+          "value": "Magnitude of Biot–Savart contribution?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "dB=\\mu_0 I\\,dl\\sin\\theta/(4\\pi r^2)"
+        },
+        {
+          "type": "text",
+          "value": "θ between current element and displacement to observation point."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-fields-ampere",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Ampère’s circuital law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\oint_C\\vec B\\cdot d\\vec l=\\mu_0I_{enc}"
+        },
+        {
+          "type": "text",
+          "value": "Steady currents in vacuum; signed enclosed current with right-hand orientation."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-wire",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive magnetic field around infinite straight wire."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B=\\mu_0I/(2\\pi r)"
+        },
+        {
+          "type": "text",
+          "value": "Circular Amperian path; tangential B constant on circle, B·2πr = μ₀I."
+        },
+        {
+          "type": "svg",
+          "src": "assets/wire-field.svg",
+          "alt": "wire field"
+        }
+      ],
+      "tags": [
+        "derivation",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-wire-direction",
+      "front": [
+        {
+          "type": "text",
+          "value": "How do you find magnetic field direction around a wire?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Right thumb along conventional current, fingers curl along B; out of page gives counterclockwise field."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-loop",
+      "front": [
+        {
+          "type": "text",
+          "value": "Field at center of circular N-turn coil?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B=\\mu_0NI/(2R)"
+        },
+        {
+          "type": "text",
+          "value": "Radius R, coincident turns, vacuum; along axis by right-hand rule."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-fields-loop-axis",
+      "front": [
+        {
+          "type": "text",
+          "value": "Field on axis of circular coil at distance z?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B_z=\\frac{\\mu_0NIR^2}{2(R^2+z^2)^{3/2}}"
+        },
+        {
+          "type": "text",
+          "value": "Transverse components cancel by symmetry; integrate axial Biot–Savart contributions."
+        }
+      ],
+      "tags": [
+        "formula",
+        "derivation"
+      ]
+    },
+    {
+      "id": "magnetic-fields-solenoid",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive field inside long ideal solenoid."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "B=\\mu_0nI=\\mu_0NI/L"
+        },
+        {
+          "type": "text",
+          "value": "Rectangular Amperian loop; exterior field negligible; enclosed current nIl, so Bl = μ₀nIl."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "magnetic-fields-parallel-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Force per length between long parallel wires?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F/L=\\mu_0\\lvert I_1I_2\\rvert/(2\\pi d)"
+        },
+        {
+          "type": "text",
+          "value": "Same direction attracts, opposite repels; d separation; magnitude N/m."
+        }
+      ],
+      "tags": [
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-flux",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define magnetic flux."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Phi_B=\\int_S\\vec B\\cdot d\\vec A,\\quad\\Phi_B=BA\\cos\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Signed scalar, weber (Wb = T·m²). For uniform B and flat surface θ is angle with normal."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "magnetic-fields-gauss",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Gauss’s law for magnetism."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\oint_S\\vec B\\cdot d\\vec A=0"
+        },
+        {
+          "type": "text",
+          "value": "Net magnetic flux through any closed surface is zero; no observed isolated magnetic monopoles."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "magnetic-fields-displacement",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define displacement current in vacuum."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I_d=\\varepsilon_0\\frac{d\\Phi_E}{dt}"
+        },
+        {
+          "type": "text",
+          "value": "Changing electric flux contributes to magnetic circulation; units A, not transport of charge across vacuum."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "magnetic-fields-maxwell",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Ampère–Maxwell law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\oint_C\\vec B\\cdot d\\vec l=\\mu_0(I_{enc}+\\varepsilon_0d\\Phi_E/dt)"
+        },
+        {
+          "type": "text",
+          "value": "Includes conduction and displacement current."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "magnetic-fields-calc-wire",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find B 0.1 m from a long wire carrying 10 A in vacuum."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "20 μT."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-fields-calc-solenoid",
+      "front": [
+        {
+          "type": "text",
+          "value": "Long solenoid has 1000 turns/m and current 2 A. Find B in vacuum."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "2.51 mT."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

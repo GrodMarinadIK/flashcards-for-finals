@@ -1,0 +1,336 @@
+{
+  "id": "weather",
+  "title": "Ауа райы — Погода",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "weather-001",
+      "kk": "ауа райы",
+      "ru": "погода",
+      "en": "weather"
+    },
+    {
+      "id": "weather-002",
+      "kk": "ауа",
+      "ru": "воздух",
+      "en": "air"
+    },
+    {
+      "id": "weather-003",
+      "kk": "жыл мезгілі",
+      "ru": "время года",
+      "en": "season"
+    },
+    {
+      "id": "weather-004",
+      "kk": "көктем",
+      "ru": "весна",
+      "en": "spring"
+    },
+    {
+      "id": "weather-005",
+      "kk": "жаз",
+      "ru": "лето",
+      "en": "summer"
+    },
+    {
+      "id": "weather-006",
+      "kk": "күз",
+      "ru": "осень",
+      "en": "autumn"
+    },
+    {
+      "id": "weather-007",
+      "kk": "қыс",
+      "ru": "зима",
+      "en": "winter"
+    },
+    {
+      "id": "weather-008",
+      "kk": "күн",
+      "ru": "солнце; день",
+      "en": "sun; day"
+    },
+    {
+      "id": "weather-009",
+      "kk": "бұлт",
+      "ru": "облако",
+      "en": "cloud"
+    },
+    {
+      "id": "weather-010",
+      "kk": "бұлтты",
+      "ru": "облачный",
+      "en": "cloudy"
+    },
+    {
+      "id": "weather-011",
+      "kk": "бұлттылық",
+      "ru": "облачность",
+      "en": "cloud cover"
+    },
+    {
+      "id": "weather-012",
+      "kk": "жауын-шашын",
+      "ru": "осадки",
+      "en": "precipitation"
+    },
+    {
+      "id": "weather-013",
+      "kk": "жаңбыр",
+      "ru": "дождь",
+      "en": "rain"
+    },
+    {
+      "id": "weather-014",
+      "kk": "қар",
+      "ru": "снег",
+      "en": "snow"
+    },
+    {
+      "id": "weather-015",
+      "kk": "жел",
+      "ru": "ветер",
+      "en": "wind"
+    },
+    {
+      "id": "weather-016",
+      "kk": "найзағай",
+      "ru": "молния; гроза",
+      "en": "lightning; thunderstorm"
+    },
+    {
+      "id": "weather-017",
+      "kk": "күн күркіреуі",
+      "ru": "гром",
+      "en": "thunder"
+    },
+    {
+      "id": "weather-018",
+      "kk": "боран",
+      "ru": "метель",
+      "en": "blizzard"
+    },
+    {
+      "id": "weather-019",
+      "kk": "тұман",
+      "ru": "туман",
+      "en": "fog"
+    },
+    {
+      "id": "weather-020",
+      "kk": "бұршақ",
+      "ru": "град",
+      "en": "hail"
+    },
+    {
+      "id": "weather-021",
+      "kk": "аяз",
+      "ru": "мороз",
+      "en": "frost"
+    },
+    {
+      "id": "weather-022",
+      "kk": "құбылыс",
+      "ru": "явление",
+      "en": "phenomenon"
+    },
+    {
+      "id": "weather-023",
+      "kk": "құбылмалы",
+      "ru": "изменчивый",
+      "en": "changeable"
+    },
+    {
+      "id": "weather-024",
+      "kk": "өзгеру",
+      "ru": "изменяться",
+      "en": "to change"
+    },
+    {
+      "id": "weather-025",
+      "kk": "өзгеріс",
+      "ru": "изменение",
+      "en": "change"
+    },
+    {
+      "id": "weather-026",
+      "kk": "ауа температурасы",
+      "ru": "температура воздуха",
+      "en": "air temperature"
+    },
+    {
+      "id": "weather-027",
+      "kk": "суық",
+      "ru": "холодный; холодно",
+      "en": "cold"
+    },
+    {
+      "id": "weather-028",
+      "kk": "жылы",
+      "ru": "тёплый; тепло",
+      "en": "warm"
+    },
+    {
+      "id": "weather-029",
+      "kk": "ыстық",
+      "ru": "горячий; жарко",
+      "en": "hot"
+    },
+    {
+      "id": "weather-030",
+      "kk": "салқын",
+      "ru": "прохладный",
+      "en": "cool"
+    },
+    {
+      "id": "weather-031",
+      "kk": "салқындық",
+      "ru": "прохлада",
+      "en": "coolness"
+    },
+    {
+      "id": "weather-032",
+      "kk": "аптап ыстық",
+      "ru": "зной",
+      "en": "scorching heat"
+    },
+    {
+      "id": "weather-033",
+      "kk": "нөсер жаңбыр",
+      "ru": "проливной дождь",
+      "en": "downpour"
+    },
+    {
+      "id": "weather-034",
+      "kk": "жаңбыр жауу",
+      "ru": "идти (о дожде)",
+      "en": "to rain"
+    },
+    {
+      "id": "weather-035",
+      "kk": "қар жауу",
+      "ru": "идти (о снеге)",
+      "en": "to snow"
+    },
+    {
+      "id": "weather-036",
+      "kk": "күннің жарқырауы",
+      "ru": "сияние солнца",
+      "en": "sunshine"
+    },
+    {
+      "id": "weather-037",
+      "kk": "жел соғу",
+      "ru": "дуть (о ветре)",
+      "en": "to blow (wind)"
+    },
+    {
+      "id": "weather-038",
+      "kk": "тоңып қалу",
+      "ru": "замёрзнуть; продрогнуть",
+      "en": "to get very cold"
+    },
+    {
+      "id": "weather-039",
+      "kk": "малмандай су болу",
+      "ru": "промокнуть до нитки",
+      "en": "to get soaked"
+    },
+    {
+      "id": "weather-040",
+      "kk": "терезе сыртында",
+      "ru": "за окном",
+      "en": "outside the window"
+    },
+    {
+      "id": "weather-041",
+      "kk": "далада",
+      "ru": "на улице (на открытом воздухе)",
+      "en": "outdoors"
+    },
+    {
+      "id": "weather-042",
+      "kk": "таңертең",
+      "ru": "утром",
+      "en": "in the morning"
+    },
+    {
+      "id": "weather-043",
+      "kk": "таңертеңгі",
+      "ru": "утренний",
+      "en": "morning (adjective)"
+    },
+    {
+      "id": "weather-044",
+      "kk": "күндіз",
+      "ru": "днём",
+      "en": "during the day"
+    },
+    {
+      "id": "weather-045",
+      "kk": "кешке",
+      "ru": "вечером",
+      "en": "in the evening"
+    },
+    {
+      "id": "weather-046",
+      "kk": "түнде",
+      "ru": "ночью",
+      "en": "at night"
+    },
+    {
+      "id": "weather-047",
+      "kk": "дәл қазір",
+      "ru": "прямо сейчас",
+      "en": "right now"
+    },
+    {
+      "id": "weather-048",
+      "kk": "бір күннің ішінде",
+      "ru": "в течение одного дня",
+      "en": "within one day"
+    },
+    {
+      "id": "weather-049",
+      "kk": "жиынтық",
+      "ru": "совокупность",
+      "en": "aggregate"
+    },
+    {
+      "id": "weather-050",
+      "kk": "ауа райы болжамы",
+      "ru": "прогноз погоды",
+      "en": "weather forecast"
+    },
+    {
+      "id": "weather-051",
+      "kk": "күн ашық",
+      "ru": "ясная погода",
+      "en": "the sky is clear"
+    },
+    {
+      "id": "weather-052",
+      "kk": "күн суыту",
+      "ru": "похолодать",
+      "en": "to get colder"
+    },
+    {
+      "id": "weather-053",
+      "kk": "күн жылыну",
+      "ru": "потеплеть",
+      "en": "to get warmer"
+    }
+  ]
+}

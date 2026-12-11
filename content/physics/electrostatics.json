@@ -1,0 +1,601 @@
+{
+  "id": "electrostatics",
+  "title": "Electric Charge, Field, Gauss’s Law and Potential",
+  "description": "Physics I — Week 8. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-8"
+  ],
+  "cards": [
+    {
+      "id": "electrostatics-charge",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electric charge and its unit."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Scalar property responsible for electromagnetic interactions; coulomb (C). Like charges repel, unlike attract."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-quantization",
+      "front": [
+        {
+          "type": "text",
+          "value": "State charge quantization."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "q=Ne"
+        },
+        {
+          "type": "text",
+          "value": "Net charge is an integer multiple of elementary charge e = 1.602176634 × 10⁻¹⁹ C for ordinary isolated matter."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "electrostatics-conservation",
+      "front": [
+        {
+          "type": "text",
+          "value": "State conservation of charge."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Total charge of an isolated system is constant; charge can be transferred but not created or destroyed in net."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "electrostatics-coulomb",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Coulomb’s law in vector form."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F_{1\\leftarrow2}=kq_1q_2\\frac{\\vec r_1-\\vec r_2}{\\lvert \\vec r_1-\\vec r_2\\rvert^3},\\quad k=\\frac1{4\\pi\\varepsilon_0}"
+        },
+        {
+          "type": "text",
+          "value": "Stationary point charges in vacuum; r points from source to target. k ≈ 8.99 × 10⁹ N·m²/C²."
+        }
+      ],
+      "tags": [
+        "law",
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-force-superposition",
+      "front": [
+        {
+          "type": "text",
+          "value": "State superposition of electrostatic forces."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=\\sum_i\\vec F_i"
+        },
+        {
+          "type": "text",
+          "value": "Vector sum of forces from each source independently."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-field",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electric field strength."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec E=\\vec F/q"
+        },
+        {
+          "type": "text",
+          "value": "Force per unit positive test charge in the test-charge limit; vector, N/C = V/m."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-point-field",
+      "front": [
+        {
+          "type": "text",
+          "value": "Electric field of a point charge?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec E=kQ\\hat r/r^2"
+        },
+        {
+          "type": "text",
+          "value": "Radially outward for positive Q, inward for negative Q; vacuum."
+        },
+        {
+          "type": "svg",
+          "src": "assets/electric-field.svg",
+          "alt": "electric field"
+        }
+      ],
+      "tags": [
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-field-superposition",
+      "front": [
+        {
+          "type": "text",
+          "value": "State superposition of electric fields."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec E=\\sum_i\\vec E_i"
+        },
+        {
+          "type": "text",
+          "value": "Add vectors, not magnitudes unless collinear with signs."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-field-lines",
+      "front": [
+        {
+          "type": "text",
+          "value": "What are properties of electrostatic field lines?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Tangent gives field direction; lines do not cross; originate at positive charge or infinity and terminate at negative charge or infinity."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "electrostatics-flux",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electric flux."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Phi_E=\\int_S\\vec E\\cdot d\\vec A=EA\\cos\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Scalar signed surface integral; N·m²/C. For uniform field and flat surface, angle is with normal."
+        },
+        {
+          "type": "svg",
+          "src": "assets/flux.svg",
+          "alt": "flux"
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "electrostatics-gauss",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Gauss’s electric law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\oint_S\\vec E\\cdot d\\vec A=Q_{enc}/\\varepsilon_0"
+        },
+        {
+          "type": "text",
+          "value": "Net outward flux through a closed surface equals enclosed net charge divided by vacuum permittivity."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-zero-flux",
+      "front": [
+        {
+          "type": "text",
+          "value": "Does zero net electric flux imply zero field?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No. External charges can create nonzero field with equal inward and outward flux."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "electrostatics-gauss-sphere",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive field outside a spherical charge distribution."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E=Q/(4\\pi\\varepsilon_0r^2)"
+        },
+        {
+          "type": "text",
+          "value": "Choose concentric Gaussian sphere; E is radial and constant on it. E·4πr² = Q/ε₀."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "electrostatics-gauss-line",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive field of infinite uniform line charge."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E=\\lambda/(2\\pi\\varepsilon_0r)"
+        },
+        {
+          "type": "text",
+          "value": "Cylindrical Gaussian surface of length l; end caps contribute zero; E·2πrl = λl/ε₀."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "electrostatics-gauss-sheet",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive field of infinite uniform nonconducting sheet."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E=\\sigma/(2\\varepsilon_0)"
+        },
+        {
+          "type": "text",
+          "value": "Symmetric pillbox, flux through two faces; 2EA = σA/ε₀."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "electrostatics-potential",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define electric potential."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V=U/q"
+        },
+        {
+          "type": "text",
+          "value": "Potential energy per unit charge; scalar, volt = J/C."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-point-potential",
+      "front": [
+        {
+          "type": "text",
+          "value": "Potential of a point charge with zero at infinity?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V=kQ/r"
+        },
+        {
+          "type": "text",
+          "value": "Signed scalar; vacuum."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "electrostatics-potential-superposition",
+      "front": [
+        {
+          "type": "text",
+          "value": "State superposition of electric potentials."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V=\\sum_i kQ_i/r_i"
+        },
+        {
+          "type": "text",
+          "value": "Algebraic scalar sum, unlike force and field."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-potential-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Potential energy of two point charges?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=kq_1q_2/r"
+        },
+        {
+          "type": "text",
+          "value": "Zero at infinite separation; sign depends on charge product."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "electrostatics-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Work done by electrostatic field from A to B?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W_{A\\to B}=q(V_A-V_B)=-\\Delta U"
+        },
+        {
+          "type": "text",
+          "value": "Path independent; positive when potential energy decreases."
+        }
+      ],
+      "tags": [
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-potential-integral",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate potential difference to electric field."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V_B-V_A=-\\int_A^B\\vec E\\cdot d\\vec l"
+        },
+        {
+          "type": "text",
+          "value": "Electrostatic field; integrate along any path."
+        }
+      ],
+      "tags": [
+        "formula",
+        "derivation"
+      ]
+    },
+    {
+      "id": "electrostatics-gradient",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate electric field to potential gradient."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec E=-\\nabla V"
+        },
+        {
+          "type": "text",
+          "value": "Field points toward steepest decrease in potential."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "electrostatics-equipotential",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is an equipotential surface?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Constant potential; electric field perpendicular wherever nonzero; no electrostatic work along surface."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "electrostatics-uniform",
+      "front": [
+        {
+          "type": "text",
+          "value": "Work in uniform electric field?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=qEd\\cos\\theta"
+        },
+        {
+          "type": "text",
+          "value": "θ between E and displacement; q signed."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "electrostatics-calc-coulomb",
+      "front": [
+        {
+          "type": "text",
+          "value": "Two +2 μC charges separated by 0.3 m. Find force (k = 9 × 10⁹)."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "0.4 N, repulsive."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-calc-potential",
+      "front": [
+        {
+          "type": "text",
+          "value": "A +3 μC charge moves from 100 V to 20 V. Find field work."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "+240 μJ."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    },
+    {
+      "id": "electrostatics-calc-flux",
+      "front": [
+        {
+          "type": "text",
+          "value": "Uniform field 200 N/C crosses 0.5 m² at 60° to normal. Find flux."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "50 N·m²/C."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

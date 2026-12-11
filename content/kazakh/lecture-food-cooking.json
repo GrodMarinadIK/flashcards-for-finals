@@ -1,0 +1,613 @@
+{
+  "id": "lecture-food-cooking",
+  "title": "Тағам — Продукты, ресторан и готовка",
+  "description": "Неделя 9 и документ Ас туралы; нормативные написания вместо отдельных опечаток в слайдах",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-food-cooking-001",
+      "kk": "арқау",
+      "ru": "опора",
+      "en": "support"
+    },
+    {
+      "id": "lecture-food-cooking-002",
+      "kk": "күш-қуат",
+      "ru": "силы, энергия",
+      "en": "strength, energy"
+    },
+    {
+      "id": "lecture-food-cooking-003",
+      "kk": "даяшы",
+      "ru": "официант",
+      "en": "waiter"
+    },
+    {
+      "id": "lecture-food-cooking-004",
+      "kk": "қызмет көрсету",
+      "ru": "обслуживать",
+      "en": "provide service"
+    },
+    {
+      "id": "lecture-food-cooking-005",
+      "kk": "тапсырысты қабылдау",
+      "ru": "принимать заказ",
+      "en": "accept an order"
+    },
+    {
+      "id": "lecture-food-cooking-006",
+      "kk": "ас мәзірі",
+      "ru": "меню",
+      "en": "menu"
+    },
+    {
+      "id": "lecture-food-cooking-007",
+      "kk": "есепті әкелу",
+      "ru": "принести счёт",
+      "en": "bring the bill"
+    },
+    {
+      "id": "lecture-food-cooking-008",
+      "kk": "кеңес беру",
+      "ru": "давать совет",
+      "en": "give advice"
+    },
+    {
+      "id": "lecture-food-cooking-009",
+      "kk": "дәмін татып көру",
+      "ru": "пробовать на вкус",
+      "en": "taste"
+    },
+    {
+      "id": "lecture-food-cooking-010",
+      "kk": "алғысын білдіру",
+      "ru": "выражать благодарность",
+      "en": "express gratitude"
+    },
+    {
+      "id": "lecture-food-cooking-011",
+      "kk": "есептесу",
+      "ru": "рассчитываться",
+      "en": "settle the bill"
+    },
+    {
+      "id": "lecture-food-cooking-012",
+      "kk": "тәрелке",
+      "ru": "тарелка",
+      "en": "plate"
+    },
+    {
+      "id": "lecture-food-cooking-013",
+      "kk": "шанышқы",
+      "ru": "вилка",
+      "en": "fork"
+    },
+    {
+      "id": "lecture-food-cooking-014",
+      "kk": "ас қасық",
+      "ru": "столовая ложка",
+      "en": "tablespoon"
+    },
+    {
+      "id": "lecture-food-cooking-015",
+      "kk": "шай қасық",
+      "ru": "чайная ложка",
+      "en": "teaspoon"
+    },
+    {
+      "id": "lecture-food-cooking-016",
+      "kk": "пышақ",
+      "ru": "нож",
+      "en": "knife"
+    },
+    {
+      "id": "lecture-food-cooking-017",
+      "kk": "майлық",
+      "ru": "салфетка",
+      "en": "napkin"
+    },
+    {
+      "id": "lecture-food-cooking-018",
+      "kk": "қышқыл",
+      "ru": "кислый",
+      "en": "sour"
+    },
+    {
+      "id": "lecture-food-cooking-019",
+      "kk": "шикі",
+      "ru": "сырой",
+      "en": "raw"
+    },
+    {
+      "id": "lecture-food-cooking-020",
+      "kk": "дәмсіз",
+      "ru": "невкусный",
+      "en": "tasteless"
+    },
+    {
+      "id": "lecture-food-cooking-021",
+      "kk": "күйген",
+      "ru": "подгоревший",
+      "en": "burnt"
+    },
+    {
+      "id": "lecture-food-cooking-022",
+      "kk": "тіл үйіреді",
+      "ru": "очень вкусно",
+      "en": "delicious"
+    },
+    {
+      "id": "lecture-food-cooking-023",
+      "kk": "бұрыш",
+      "ru": "перец",
+      "en": "pepper"
+    },
+    {
+      "id": "lecture-food-cooking-024",
+      "kk": "сірке суы",
+      "ru": "уксус",
+      "en": "vinegar"
+    },
+    {
+      "id": "lecture-food-cooking-025",
+      "kk": "өсімдік майы",
+      "ru": "растительное масло",
+      "en": "vegetable oil"
+    },
+    {
+      "id": "lecture-food-cooking-026",
+      "kk": "қыша",
+      "ru": "горчица",
+      "en": "mustard"
+    },
+    {
+      "id": "lecture-food-cooking-027",
+      "kk": "тіс шұқығыш",
+      "ru": "зубочистка",
+      "en": "toothpick"
+    },
+    {
+      "id": "lecture-food-cooking-028",
+      "kk": "бал",
+      "ru": "мёд",
+      "en": "honey"
+    },
+    {
+      "id": "lecture-food-cooking-029",
+      "kk": "тазалау",
+      "ru": "чистить",
+      "en": "clean"
+    },
+    {
+      "id": "lecture-food-cooking-030",
+      "kk": "аршу",
+      "ru": "очищать от кожуры",
+      "en": "peel"
+    },
+    {
+      "id": "lecture-food-cooking-031",
+      "kk": "турау",
+      "ru": "нарезать",
+      "en": "chop"
+    },
+    {
+      "id": "lecture-food-cooking-032",
+      "kk": "кесу",
+      "ru": "резать",
+      "en": "cut"
+    },
+    {
+      "id": "lecture-food-cooking-033",
+      "kk": "құю",
+      "ru": "наливать",
+      "en": "pour"
+    },
+    {
+      "id": "lecture-food-cooking-034",
+      "kk": "қосу",
+      "ru": "добавлять",
+      "en": "add"
+    },
+    {
+      "id": "lecture-food-cooking-035",
+      "kk": "араластыру",
+      "ru": "перемешивать",
+      "en": "mix"
+    },
+    {
+      "id": "lecture-food-cooking-036",
+      "kk": "отқа қою",
+      "ru": "ставить на огонь",
+      "en": "put on the heat"
+    },
+    {
+      "id": "lecture-food-cooking-037",
+      "kk": "пешке қою",
+      "ru": "ставить в печь",
+      "en": "put in the oven"
+    },
+    {
+      "id": "lecture-food-cooking-038",
+      "kk": "қайнату",
+      "ru": "кипятить, варить",
+      "en": "boil"
+    },
+    {
+      "id": "lecture-food-cooking-039",
+      "kk": "қуыру",
+      "ru": "жарить",
+      "en": "fry"
+    },
+    {
+      "id": "lecture-food-cooking-040",
+      "kk": "бұқтыру",
+      "ru": "тушить",
+      "en": "stew"
+    },
+    {
+      "id": "lecture-food-cooking-041",
+      "kk": "булау",
+      "ru": "готовить на пару",
+      "en": "steam"
+    },
+    {
+      "id": "lecture-food-cooking-042",
+      "kk": "пісіру",
+      "ru": "готовить, печь",
+      "en": "cook, bake"
+    },
+    {
+      "id": "lecture-food-cooking-043",
+      "kk": "езу",
+      "ru": "разминать",
+      "en": "mash"
+    },
+    {
+      "id": "lecture-food-cooking-044",
+      "kk": "ет тарту",
+      "ru": "пропускать мясо через мясорубку",
+      "en": "mince meat"
+    },
+    {
+      "id": "lecture-food-cooking-045",
+      "kk": "илеу",
+      "ru": "месить",
+      "en": "knead"
+    },
+    {
+      "id": "lecture-food-cooking-046",
+      "kk": "жаю",
+      "ru": "раскатывать, расстилать",
+      "en": "roll out, spread"
+    },
+    {
+      "id": "lecture-food-cooking-047",
+      "kk": "ыстау",
+      "ru": "коптить",
+      "en": "smoke"
+    },
+    {
+      "id": "lecture-food-cooking-048",
+      "kk": "қамыр",
+      "ru": "тесто",
+      "en": "dough"
+    },
+    {
+      "id": "lecture-food-cooking-049",
+      "kk": "қымыз",
+      "ru": "кумыс",
+      "en": "fermented mare's milk"
+    },
+    {
+      "id": "lecture-food-cooking-050",
+      "kk": "шұбат",
+      "ru": "шубат",
+      "en": "fermented camel's milk"
+    },
+    {
+      "id": "lecture-food-cooking-051",
+      "kk": "айран",
+      "ru": "айран",
+      "en": "ayran"
+    },
+    {
+      "id": "lecture-food-cooking-052",
+      "kk": "бәліш",
+      "ru": "пирог",
+      "en": "pie"
+    },
+    {
+      "id": "lecture-food-cooking-053",
+      "kk": "тұшпара",
+      "ru": "пельмени",
+      "en": "dumplings"
+    },
+    {
+      "id": "lecture-food-cooking-054",
+      "kk": "шұжық",
+      "ru": "колбаса",
+      "en": "sausage"
+    },
+    {
+      "id": "lecture-food-cooking-055",
+      "kk": "бауырсақ",
+      "ru": "баурсак",
+      "en": "fried dough"
+    },
+    {
+      "id": "lecture-food-cooking-056",
+      "kk": "жаңғақ",
+      "ru": "орех",
+      "en": "nut"
+    },
+    {
+      "id": "lecture-food-cooking-057",
+      "kk": "кептірілген жеміс",
+      "ru": "сухофрукты",
+      "en": "dried fruit"
+    },
+    {
+      "id": "lecture-food-cooking-058",
+      "kk": "дастарханды жаю",
+      "ru": "накрывать на стол",
+      "en": "set the table"
+    },
+    {
+      "id": "lecture-food-cooking-059",
+      "kk": "сүт ашиды",
+      "ru": "молоко скисает",
+      "en": "milk turns sour"
+    },
+    {
+      "id": "lecture-food-cooking-060",
+      "kk": "сүзу",
+      "ru": "процеживать",
+      "en": "strain"
+    },
+    {
+      "id": "lecture-food-cooking-061",
+      "kk": "сүрлеу",
+      "ru": "вялить, коптить мясо",
+      "en": "cure meat"
+    },
+    {
+      "id": "lecture-food-cooking-062",
+      "kk": "қақтау",
+      "ru": "вялить, сушить",
+      "en": "dry-cure"
+    },
+    {
+      "id": "lecture-food-cooking-063",
+      "kk": "пайдалы өнімдер",
+      "ru": "полезные продукты",
+      "en": "healthy foods"
+    },
+    {
+      "id": "lecture-food-cooking-064",
+      "kk": "күйзелу",
+      "ru": "испытывать стресс",
+      "en": "experience stress"
+    },
+    {
+      "id": "lecture-food-cooking-065",
+      "kk": "жүйке жүйесі",
+      "ru": "нервная система",
+      "en": "nervous system"
+    },
+    {
+      "id": "lecture-food-cooking-066",
+      "kk": "қан айналымы",
+      "ru": "кровообращение",
+      "en": "blood circulation"
+    },
+    {
+      "id": "lecture-food-cooking-067",
+      "kk": "ас қорыту жүйесі",
+      "ru": "пищеварительная система",
+      "en": "digestive system"
+    },
+    {
+      "id": "lecture-food-cooking-068",
+      "kk": "тыныс алу жүйесі",
+      "ru": "дыхательная система",
+      "en": "respiratory system"
+    },
+    {
+      "id": "lecture-food-cooking-069",
+      "kk": "мазасыздану",
+      "ru": "беспокоиться",
+      "en": "worry"
+    },
+    {
+      "id": "lecture-food-cooking-070",
+      "kk": "келі",
+      "ru": "килограмм",
+      "en": "kilogram"
+    },
+    {
+      "id": "lecture-food-cooking-071",
+      "kk": "дана",
+      "ru": "штука",
+      "en": "piece"
+    },
+    {
+      "id": "lecture-food-cooking-072",
+      "kk": "бөлке",
+      "ru": "булка, буханка",
+      "en": "loaf"
+    },
+    {
+      "id": "lecture-food-cooking-073",
+      "kk": "қорап",
+      "ru": "коробка",
+      "en": "box"
+    },
+    {
+      "id": "lecture-food-cooking-074",
+      "kk": "бөтелке",
+      "ru": "бутылка",
+      "en": "bottle"
+    },
+    {
+      "id": "lecture-food-cooking-075",
+      "kk": "жидек",
+      "ru": "ягода",
+      "en": "berry"
+    },
+    {
+      "id": "lecture-food-cooking-076",
+      "kk": "алма",
+      "ru": "яблоко",
+      "en": "apple"
+    },
+    {
+      "id": "lecture-food-cooking-077",
+      "kk": "алмұрт",
+      "ru": "груша",
+      "en": "pear"
+    },
+    {
+      "id": "lecture-food-cooking-078",
+      "kk": "өрік",
+      "ru": "абрикос",
+      "en": "apricot"
+    },
+    {
+      "id": "lecture-food-cooking-079",
+      "kk": "шабдалы",
+      "ru": "персик",
+      "en": "peach"
+    },
+    {
+      "id": "lecture-food-cooking-080",
+      "kk": "шие",
+      "ru": "вишня",
+      "en": "sour cherry"
+    },
+    {
+      "id": "lecture-food-cooking-081",
+      "kk": "қарақат",
+      "ru": "смородина",
+      "en": "currant"
+    },
+    {
+      "id": "lecture-food-cooking-082",
+      "kk": "қауын",
+      "ru": "дыня",
+      "en": "melon"
+    },
+    {
+      "id": "lecture-food-cooking-083",
+      "kk": "қарбыз",
+      "ru": "арбуз",
+      "en": "watermelon"
+    },
+    {
+      "id": "lecture-food-cooking-084",
+      "kk": "картоп",
+      "ru": "картофель",
+      "en": "potato"
+    },
+    {
+      "id": "lecture-food-cooking-085",
+      "kk": "қияр",
+      "ru": "огурец",
+      "en": "cucumber"
+    },
+    {
+      "id": "lecture-food-cooking-086",
+      "kk": "қызанақ",
+      "ru": "помидор",
+      "en": "tomato"
+    },
+    {
+      "id": "lecture-food-cooking-087",
+      "kk": "қызылша",
+      "ru": "свёкла",
+      "en": "beetroot"
+    },
+    {
+      "id": "lecture-food-cooking-088",
+      "kk": "асқабақ",
+      "ru": "тыква",
+      "en": "pumpkin"
+    },
+    {
+      "id": "lecture-food-cooking-089",
+      "kk": "сәбіз",
+      "ru": "морковь",
+      "en": "carrot"
+    },
+    {
+      "id": "lecture-food-cooking-090",
+      "kk": "пияз",
+      "ru": "лук",
+      "en": "onion"
+    },
+    {
+      "id": "lecture-food-cooking-091",
+      "kk": "қырыққабат",
+      "ru": "капуста",
+      "en": "cabbage"
+    },
+    {
+      "id": "lecture-food-cooking-092",
+      "kk": "аскөк",
+      "ru": "укроп",
+      "en": "dill"
+    },
+    {
+      "id": "lecture-food-cooking-093",
+      "kk": "ақжелкен",
+      "ru": "петрушка",
+      "en": "parsley"
+    },
+    {
+      "id": "lecture-food-cooking-094",
+      "kk": "сарымсақ",
+      "ru": "чеснок",
+      "en": "garlic"
+    },
+    {
+      "id": "lecture-food-cooking-095",
+      "kk": "тұтынушы",
+      "ru": "потребитель",
+      "en": "consumer"
+    },
+    {
+      "id": "lecture-food-cooking-096",
+      "kk": "ағза",
+      "ru": "организм",
+      "en": "organism"
+    },
+    {
+      "id": "lecture-food-cooking-097",
+      "kk": "дәрумен",
+      "ru": "витамин",
+      "en": "vitamin"
+    },
+    {
+      "id": "lecture-food-cooking-098",
+      "kk": "зейін",
+      "ru": "внимание",
+      "en": "attention"
+    },
+    {
+      "id": "lecture-food-cooking-099",
+      "kk": "сергек",
+      "ru": "бодрый",
+      "en": "alert"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "modules": {
+    "kinematics": 20,
+    "dynamics": 18,
+    "energy-momentum": 23,
+    "rotation-fluids": 23,
+    "thermal-physics": 29,
+    "thermodynamics": 22,
+    "electrostatics": 27,
+    "capacitors-current": 26,
+    "dc-circuits": 24,
+    "magnetic-forces": 20,
+    "magnetic-fields": 17,
+    "induction": 17,
+    "inductance-circuits": 24,
+    "relativity": 24,
+    "exam-practice": 17
+  },
+  "total_cards": 331,
+  "svg_assets": 24,
+  "schema_validation": "passed",
+  "global_card_id_uniqueness": "passed",
+  "svg_references_and_xml": "passed",
+  "latex_brace_check": "passed",
+  "katex_runtime": "not run; repository and KaTeX runtime not available"
+}

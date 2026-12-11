@@ -1,0 +1,515 @@
+{
+  "id": "dc-circuits",
+  "title": "DC Circuits, Kirchhoff’s Rules and Materials",
+  "description": "Physics I — Week 10. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-10"
+  ],
+  "cards": [
+    {
+      "id": "dc-circuits-dc-ac",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish DC and AC."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "DC maintains direction; AC periodically reverses. Sinusoidal AC frequency is in Hz."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dc-circuits-ac",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give sinusoidal current and RMS value."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I(t)=I_0\\sin(\\omega t+\\phi),\\quad I_{rms}=I_0/\\sqrt2"
+        },
+        {
+          "type": "text",
+          "value": "I₀ peak current; ω = 2πf; RMS formula for pure sinusoid."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-battery",
+      "front": [
+        {
+          "type": "text",
+          "value": "Current and terminal voltage of discharging real battery?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=\\mathcal E/(R+r),\\quad V=\\mathcal E-Ir"
+        },
+        {
+          "type": "text",
+          "value": "EMF ε, internal resistance r, external R."
+        },
+        {
+          "type": "svg",
+          "src": "assets/battery.svg",
+          "alt": "battery"
+        }
+      ],
+      "tags": [
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "dc-circuits-charging",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is terminal voltage when battery is charged?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "For current I entering positive terminal, V = ε + Ir."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-battery-power",
+      "front": [
+        {
+          "type": "text",
+          "value": "How is source power divided?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal EI=I^2R+I^2r"
+        },
+        {
+          "type": "text",
+          "value": "Useful load power and internal Joule loss sum to source power."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-max-power",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive maximum power transfer condition."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "P_{max}=\\mathcal E^2/(4r)"
+        },
+        {
+          "type": "text",
+          "value": "Differentiate P(R) = ε²R/(R+r)²: derivative ε²(r−R)/(R+r)³. Maximum at R = r for r > 0."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "dc-circuits-efficiency",
+      "front": [
+        {
+          "type": "text",
+          "value": "Efficiency of real battery delivering to resistive load?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\eta=R/(R+r)"
+        },
+        {
+          "type": "text",
+          "value": "At maximum power transfer efficiency is 50%; maximum efficiency is not maximum power."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-series",
+      "front": [
+        {
+          "type": "text",
+          "value": "Equivalent resistance in series?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "R_{eq}=\\sum_iR_i"
+        },
+        {
+          "type": "text",
+          "value": "Same current; voltage drops add."
+        },
+        {
+          "type": "svg",
+          "src": "assets/resistors.svg",
+          "alt": "resistors"
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-parallel",
+      "front": [
+        {
+          "type": "text",
+          "value": "Equivalent resistance in parallel?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "1/R_{eq}=\\sum_i1/R_i"
+        },
+        {
+          "type": "text",
+          "value": "Same voltage; branch currents add."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-divider",
+      "front": [
+        {
+          "type": "text",
+          "value": "Voltage divider for two series resistors?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V_2=V_{in}R_2/(R_1+R_2)"
+        },
+        {
+          "type": "text",
+          "value": "Unloaded divider; output across R₂."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-junction",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Kirchhoff’s junction rule."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sum I_{in}=\\sum I_{out}"
+        },
+        {
+          "type": "text",
+          "value": "Conservation of charge for steady circuit; currents into node equal currents out."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "dc-circuits-loop",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Kirchhoff’s loop rule."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sum_{loop}\\Delta V=0"
+        },
+        {
+          "type": "text",
+          "value": "Algebraic voltage changes sum to zero in lumped DC circuit with no unaccounted changing magnetic flux."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "dc-circuits-signs",
+      "front": [
+        {
+          "type": "text",
+          "value": "What signs are used when traversing a circuit loop?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Along resistor current: −IR; against: +IR. Source negative to positive: +ε; reverse: −ε."
+        }
+      ],
+      "tags": [
+        "conceptual",
+        "exam"
+      ]
+    },
+    {
+      "id": "dc-circuits-negative-current",
+      "front": [
+        {
+          "type": "text",
+          "value": "What does negative current in a solved Kirchhoff system mean?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Actual current is opposite the arbitrarily assumed direction."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "dc-circuits-carriers",
+      "front": [
+        {
+          "type": "text",
+          "value": "What carries current in metals, electrolytes and semiconductors?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Electrons; positive and negative ions; electrons and holes, respectively."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dc-circuits-bands",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish valence band, conduction band and band gap."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Valence band contains bound-state electrons; conduction band permits mobile carriers; gap is energy separation, often in eV."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dc-circuits-semiconductor",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why can semiconductor conductivity be controlled?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Carrier populations can be changed by doping, temperature, illumination or electric fields."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "dc-circuits-drift",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate current to drift speed."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=n\\lvert q\\rvert Av_d"
+        },
+        {
+          "type": "text",
+          "value": "n carrier number density (m⁻³), A cross-section, q carrier charge, vd drift speed."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-current-density",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define current density."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec J=nq\\vec v_d"
+        },
+        {
+          "type": "text",
+          "value": "Vector charge flow per area, A/m²; for uniform normal current magnitude J = I/A."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dc-circuits-conductivity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define conductivity and microscopic Ohm’s law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sigma=1/\\rho,\\quad\\vec J=\\sigma\\vec E"
+        },
+        {
+          "type": "text",
+          "value": "σ in S/m, reciprocal of resistivity, linear isotropic material."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-temperature",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does metal resistance vary near reference temperature?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "R=R_0[1+\\alpha(T-T_0)]"
+        },
+        {
+          "type": "text",
+          "value": "Approximately linear over limited temperature range; α in K⁻¹, typically positive for metals."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dc-circuits-calc-parallel",
+      "front": [
+        {
+          "type": "text",
+          "value": "6 Ω and 3 Ω in parallel across 12 V. Find equivalent resistance and total current."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "2 Ω; 6 A."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "dc-circuits-calc-battery",
+      "front": [
+        {
+          "type": "text",
+          "value": "12 V EMF, r = 1 Ω, R = 5 Ω. Find current and terminal voltage."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "2 A; 10 V."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    },
+    {
+      "id": "dc-circuits-calc-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "6 V battery supplies 50 mA for 18 h at constant terminal voltage. Find delivered energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "19,440 J = 5.4 Wh."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    }
+  ]
+}

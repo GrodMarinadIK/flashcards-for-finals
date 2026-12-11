@@ -1,0 +1,551 @@
+{
+  "id": "lecture-grammar",
+  "title": "Грамматика — практика по лекциям",
+  "description": "Дополнительные задания по грамматическим темам недель 1–13; примеры составлены на основе курса.",
+  "tags": [
+    "lecture",
+    "grammar"
+  ],
+  "cards": [
+    {
+      "id": "lecture-grammar-001",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как называется наречие времени по-казахски?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Мезгіл үстеу. Отвечает на қашан? (когда?), например бүгін, кеше, ертең."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-002",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как называется наречие меры и степени?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Мөлшер үстеу: өте, тым, аздап, едәуір, біршама."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-003",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: довольно дешёвый."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Біршама арзан."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-004",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: слишком дорогой."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Тым қымбат."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-005",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: я хочу посмотреть видео."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Менің бейнежазба көргім келеді."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-006",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как образуется конструкция желания?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Основа + -ғы/-гі/-қы/-кі + притяжательное окончание + келу."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-007",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: ты хочешь пойти в музей?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Сенің мұражайға барғың келе ме?"
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-008",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: он хочет написать письмо другу."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Оның досына хат жазғысы келеді."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-009",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: я не хочу идти."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Менің барғым келмейді."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-010",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как выразить способность выполнить действие?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Основа + -а/-е/-й + алу: жаза аламын."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-011",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: я не умею плавать."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Мен жүзе алмаймын."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-012",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: вы сможете прийти завтра?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Сіз ертең келе аласыз ба?"
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-013",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: мы не смогли пойти на базар."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Біз базарға бара алмадық."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-014",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй условную форму от ішу для сен."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Ішсең."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-015",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй условную форму от бару для біз."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Барсақ."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-016",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: если ты будешь правильно питаться."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Егер дұрыс тамақтансаң."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-017",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как называется настоящее время конкретного действия?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Нақ осы шақ: оқып отырмын, жауып тұр."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-018",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как называется настоящее время регулярного действия?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Ауыспалы осы шақ: күнде оқимын."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-019",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: сейчас идёт дождь."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Қазір жаңбыр жауып тұр."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-020",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: осенью часто идёт дождь."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Күзде жаңбыр жиі жауады."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-021",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: снег тает."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Қар еріп жатыр."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-022",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй дательный падеж от менің үйім."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Үйіме."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-023",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй дательный падеж от оның мектебі."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Мектебіне."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-024",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй дательный падеж от саябақ."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Саябаққа."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-025",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй дательный падеж от көрме."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Көрмеге."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-026",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: перед обедом."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Түскі асқа дейін."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-027",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: после занятий."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Сабақтан кейін."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-028",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй прилагательное от бұлт."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Бұлтты — облачный."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-029",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй прилагательное от жел."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Желді — ветреный."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-030",
+      "front": [
+        {
+          "type": "text",
+          "value": "Образуй прилагательное от орман с отрицанием наличия."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Ормансыз — безлесный."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-031",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как образовать сравнительную степень от терең?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Тереңдеу или тереңірек."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-032",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как записать «восьмой класс» цифрой?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "8-сынып."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-033",
+      "front": [
+        {
+          "type": "text",
+          "value": "Как записать «XXI век» римскими цифрами?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "XXI ғасыр (без дефиса)."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-034",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: моя книга."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Менің кітабым (п → б)."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-035",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: моя дверь."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Менің есігім (к → г)."
+        }
+      ]
+    },
+    {
+      "id": "lecture-grammar-036",
+      "front": [
+        {
+          "type": "text",
+          "value": "Переведи: мой урок."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Менің сабағым (қ → ғ)."
+        }
+      ]
+    }
+  ]
+}

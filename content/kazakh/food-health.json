@@ -1,0 +1,258 @@
+{
+  "id": "food-health",
+  "title": "Тамақ және денсаулық — Еда и здоровье",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "food-health-001",
+      "kk": "тамақ",
+      "ru": "еда",
+      "en": "food"
+    },
+    {
+      "id": "food-health-002",
+      "kk": "тағам",
+      "ru": "блюдо; пища",
+      "en": "dish; food"
+    },
+    {
+      "id": "food-health-003",
+      "kk": "дұрыс тамақтану",
+      "ru": "правильно питаться",
+      "en": "to eat healthily"
+    },
+    {
+      "id": "food-health-004",
+      "kk": "денсаулық",
+      "ru": "здоровье",
+      "en": "health"
+    },
+    {
+      "id": "food-health-005",
+      "kk": "маңызды",
+      "ru": "важный",
+      "en": "important"
+    },
+    {
+      "id": "food-health-006",
+      "kk": "зиянды",
+      "ru": "вредный",
+      "en": "harmful"
+    },
+    {
+      "id": "food-health-007",
+      "kk": "көкөніс",
+      "ru": "овощ",
+      "en": "vegetable"
+    },
+    {
+      "id": "food-health-008",
+      "kk": "жеміс",
+      "ru": "фрукт",
+      "en": "fruit"
+    },
+    {
+      "id": "food-health-009",
+      "kk": "ет",
+      "ru": "мясо",
+      "en": "meat"
+    },
+    {
+      "id": "food-health-010",
+      "kk": "балық",
+      "ru": "рыба",
+      "en": "fish"
+    },
+    {
+      "id": "food-health-011",
+      "kk": "жұмыртқа",
+      "ru": "яйцо",
+      "en": "egg"
+    },
+    {
+      "id": "food-health-012",
+      "kk": "сүт",
+      "ru": "молоко",
+      "en": "milk"
+    },
+    {
+      "id": "food-health-013",
+      "kk": "ірімшік",
+      "ru": "сыр",
+      "en": "cheese"
+    },
+    {
+      "id": "food-health-014",
+      "kk": "нан",
+      "ru": "хлеб",
+      "en": "bread"
+    },
+    {
+      "id": "food-health-015",
+      "kk": "күріш",
+      "ru": "рис",
+      "en": "rice"
+    },
+    {
+      "id": "food-health-016",
+      "kk": "сорпа",
+      "ru": "суп",
+      "en": "soup"
+    },
+    {
+      "id": "food-health-017",
+      "kk": "су",
+      "ru": "вода",
+      "en": "water"
+    },
+    {
+      "id": "food-health-018",
+      "kk": "шай",
+      "ru": "чай",
+      "en": "tea"
+    },
+    {
+      "id": "food-health-019",
+      "kk": "тұз",
+      "ru": "соль",
+      "en": "salt"
+    },
+    {
+      "id": "food-health-020",
+      "kk": "қант",
+      "ru": "сахар",
+      "en": "sugar"
+    },
+    {
+      "id": "food-health-021",
+      "kk": "май",
+      "ru": "масло; жир",
+      "en": "oil; fat"
+    },
+    {
+      "id": "food-health-022",
+      "kk": "таңғы ас",
+      "ru": "завтрак",
+      "en": "breakfast"
+    },
+    {
+      "id": "food-health-023",
+      "kk": "түскі ас",
+      "ru": "обед",
+      "en": "lunch"
+    },
+    {
+      "id": "food-health-024",
+      "kk": "кешкі ас",
+      "ru": "ужин",
+      "en": "dinner"
+    },
+    {
+      "id": "food-health-025",
+      "kk": "ас дайындау",
+      "ru": "готовить еду",
+      "en": "to prepare a meal"
+    },
+    {
+      "id": "food-health-026",
+      "kk": "тамақ ішу",
+      "ru": "принимать пищу",
+      "en": "to eat"
+    },
+    {
+      "id": "food-health-027",
+      "kk": "шөлдеу",
+      "ru": "испытывать жажду",
+      "en": "to be thirsty"
+    },
+    {
+      "id": "food-health-028",
+      "kk": "қарны ашу",
+      "ru": "проголодаться",
+      "en": "to get hungry"
+    },
+    {
+      "id": "food-health-029",
+      "kk": "дәмді",
+      "ru": "вкусный",
+      "en": "tasty"
+    },
+    {
+      "id": "food-health-030",
+      "kk": "тәтті",
+      "ru": "сладкий",
+      "en": "sweet"
+    },
+    {
+      "id": "food-health-031",
+      "kk": "ащы",
+      "ru": "горький; острый",
+      "en": "bitter; spicy"
+    },
+    {
+      "id": "food-health-032",
+      "kk": "тұщы",
+      "ru": "пресный",
+      "en": "unsalted; fresh"
+    },
+    {
+      "id": "food-health-033",
+      "kk": "мөлшер",
+      "ru": "количество; мера",
+      "en": "amount"
+    },
+    {
+      "id": "food-health-034",
+      "kk": "жеткілікті",
+      "ru": "достаточный",
+      "en": "sufficient"
+    },
+    {
+      "id": "food-health-035",
+      "kk": "әдет",
+      "ru": "привычка",
+      "en": "habit"
+    },
+    {
+      "id": "food-health-036",
+      "kk": "сақтау",
+      "ru": "сохранять; соблюдать",
+      "en": "to maintain; observe"
+    },
+    {
+      "id": "food-health-037",
+      "kk": "ауыру",
+      "ru": "болеть",
+      "en": "to be ill"
+    },
+    {
+      "id": "food-health-038",
+      "kk": "дәрігер",
+      "ru": "врач",
+      "en": "doctor"
+    },
+    {
+      "id": "food-health-039",
+      "kk": "емделу",
+      "ru": "лечиться",
+      "en": "to receive treatment"
+    },
+    {
+      "id": "food-health-040",
+      "kk": "тынығу",
+      "ru": "отдыхать",
+      "en": "to relax"
+    }
+  ]
+}

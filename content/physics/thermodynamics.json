@@ -1,0 +1,464 @@
+{
+  "id": "thermodynamics",
+  "title": "Entropy, Heat Engines and Real Gases",
+  "description": "Physics I — Week 6. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-6"
+  ],
+  "cards": [
+    {
+      "id": "thermodynamics-second",
+      "front": [
+        {
+          "type": "text",
+          "value": "State the second law in entropy form."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta S_{isolated}\\ge0"
+        },
+        {
+          "type": "text",
+          "value": "Total entropy of an isolated system cannot decrease; constant for reversible processes, increases for irreversible ones."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermodynamics-clausius",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Clausius statement of second law."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Heat cannot spontaneously flow from cold to hot without other effects such as external work."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermodynamics-kelvin",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Kelvin–Planck statement."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No cyclic engine can convert heat from a single reservoir entirely into work with no other effect."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "thermodynamics-entropy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define thermodynamic entropy change."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta S=\\int_i^f\\frac{\\delta Q_{rev}}{T}"
+        },
+        {
+          "type": "text",
+          "value": "State function; scalar, J/K. Evaluate along any reversible path between states."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermodynamics-statistical",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give Boltzmann entropy."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "S=k_B\\ln\\Omega"
+        },
+        {
+          "type": "text",
+          "value": "For equally probable accessible microstates Ω; kB in J/K."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-entropy-gas",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give entropy change of ideal gas with constant CV."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta S=nC_V\\ln(T_f/T_i)+nR\\ln(V_f/V_i)"
+        },
+        {
+          "type": "text",
+          "value": "Fixed amount n; reversible path used to calculate any state change."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-heat-flow",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why is spontaneous heat flow from hot to cold irreversible?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta S=Q(1/T_C-1/T_H)>0"
+        },
+        {
+          "type": "text",
+          "value": "For heat Q > 0 transferred between reservoirs, total entropy change is positive."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "thermodynamics-carnot",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe four stages of Carnot engine."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Hot isothermal expansion, reversible adiabatic expansion, cold isothermal compression, reversible adiabatic compression."
+        },
+        {
+          "type": "svg",
+          "src": "assets/carnot.svg",
+          "alt": "carnot"
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "thermodynamics-cycle",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is net internal energy change over a thermodynamic cycle?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Zero because internal energy is a state function; net work equals net heat."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "thermodynamics-engine",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define thermal efficiency."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\eta=W/Q_H=1-Q_C/Q_H"
+        },
+        {
+          "type": "text",
+          "value": "Ratio of net work output to positive heat input; dimensionless."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermodynamics-carnot-eff",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive Carnot efficiency."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\eta_C=1-T_C/T_H"
+        },
+        {
+          "type": "text",
+          "value": "Reversible cycle has zero total entropy change, so QH/TH = QC/TC. Substitute in engine efficiency."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "thermodynamics-limit",
+      "front": [
+        {
+          "type": "text",
+          "value": "Can a real heat engine exceed Carnot efficiency?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No, for the same two reservoir temperatures. Temperatures must be absolute kelvin."
+        }
+      ],
+      "tags": [
+        "conditions"
+      ]
+    },
+    {
+      "id": "thermodynamics-refrigerator",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define refrigerator and heat pump COP."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "COP_R=Q_C/W,\\quad COP_{HP}=Q_H/W"
+        },
+        {
+          "type": "text",
+          "value": "Heat removed from cold reservoir or delivered to hot reservoir per work input."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-cop-carnot",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give reversible refrigerator and heat pump COP."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "COP_R=\\frac{T_C}{T_H-T_C},\\quad COP_{HP}=\\frac{T_H}{T_H-T_C}"
+        },
+        {
+          "type": "text",
+          "value": "Two reservoirs, absolute temperatures."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-real",
+      "front": [
+        {
+          "type": "text",
+          "value": "When does ideal gas approximation fail?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "At high density or low temperature, finite molecular size and interactions matter."
+        }
+      ],
+      "tags": [
+        "conditions"
+      ]
+    },
+    {
+      "id": "thermodynamics-vdw",
+      "front": [
+        {
+          "type": "text",
+          "value": "State van der Waals equation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "(p+a n^2/V^2)(V-nb)=nRT"
+        },
+        {
+          "type": "text",
+          "value": "a corrects attractions (Pa·m⁶/mol²); b excluded molar volume (m³/mol)."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-compressibility",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define compressibility factor Z."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Z=pV/(nRT)"
+        },
+        {
+          "type": "text",
+          "value": "Dimensionless deviation from ideal gas; Z = 1 for ideal gas."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermodynamics-critical",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give van der Waals critical constants."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V_{m,c}=3b,\\quad p_c=a/(27b^2),\\quad T_c=8a/(27Rb)"
+        },
+        {
+          "type": "text",
+          "value": "Model-specific critical molar volume, pressure, temperature."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-phases",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish solid, liquid and gas."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Solid has shape and volume; liquid nearly fixed volume but variable shape; gas fills container."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "thermodynamics-expansion",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give linear and volume thermal expansion."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta l=\\alpha l_0\\Delta T,\\quad\\Delta V=\\beta V_0\\Delta T"
+        },
+        {
+          "type": "text",
+          "value": "Small temperature changes; α and β in K⁻¹; isotropic solid β ≈ 3α."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "thermodynamics-calc-engine",
+      "front": [
+        {
+          "type": "text",
+          "value": "Carnot engine between 600 K and 300 K absorbs 800 J. Find maximum work."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Efficiency 0.5; work 400 J."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "thermodynamics-calc-entropy",
+      "front": [
+        {
+          "type": "text",
+          "value": "100 J moves from 400 K to 300 K. Find total entropy change."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "0.0833 J/K."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

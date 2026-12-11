@@ -1,0 +1,529 @@
+{
+  "id": "inductance-circuits",
+  "title": "Inductance, RL, LC and RLC Circuits",
+  "description": "Physics I — Week 13. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-13"
+  ],
+  "cards": [
+    {
+      "id": "inductance-circuits-inductance",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define self-inductance."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lambda=LI"
+        },
+        {
+          "type": "text",
+          "value": "Flux linkage per current for linear fixed geometry; scalar in henry (H = Wb/A)."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "inductance-circuits-self-emf",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give self-induced EMF."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\mathcal E_L=-L\\,dI/dt"
+        },
+        {
+          "type": "text",
+          "value": "Constant L; opposes change in current, not current itself."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-solenoid",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive inductance of long solenoid."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "L=\\mu N^2A/l"
+        },
+        {
+          "type": "text",
+          "value": "B = μNI/l, flux linkage NBA; divide by I."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "inductance-circuits-rl",
+      "front": [
+        {
+          "type": "text",
+          "value": "Write series RL circuit ODE with DC source."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "L\\dot I+RI=\\mathcal E"
+        },
+        {
+          "type": "text",
+          "value": "R in Ω, L in H; current continuous for finite voltage."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-rl-rise",
+      "front": [
+        {
+          "type": "text",
+          "value": "Solve RL switch-on from zero current."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I(t)=\\frac{\\mathcal E}{R}(1-e^{-t/\\tau})"
+        },
+        {
+          "type": "text",
+          "value": "Time constant τ = L/R; final current ε/R."
+        },
+        {
+          "type": "svg",
+          "src": "assets/rl.svg",
+          "alt": "rl"
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "inductance-circuits-rl-decay",
+      "front": [
+        {
+          "type": "text",
+          "value": "Solve source-free RL decay."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I(t)=I_0e^{-t/\\tau}"
+        },
+        {
+          "type": "text",
+          "value": "Initial current I₀; exponential decay with τ = L/R."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-rl-time",
+      "front": [
+        {
+          "type": "text",
+          "value": "What fraction of final current is reached after one RL time constant?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Rise 1−e⁻¹ ≈ 63.2%; decay retains e⁻¹ ≈ 36.8%."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "inductance-circuits-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive energy stored in linear inductor."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U_B=\\int_0^I Li\\,di=\\tfrac12LI^2"
+        },
+        {
+          "type": "text",
+          "value": "Integrate power LI dI/dt over charging time."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "inductance-circuits-energy-density",
+      "front": [
+        {
+          "type": "text",
+          "value": "Magnetic energy density in linear medium?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "u_B=B^2/(2\\mu)"
+        },
+        {
+          "type": "text",
+          "value": "J/m³; μ permeability."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-mutual",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define mutual inductance."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lambda_2=MI_1,\\quad\\mathcal E_2=-M\\dot I_1"
+        },
+        {
+          "type": "text",
+          "value": "Flux linkage in secondary per primary current; H; sign depends on orientation."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "inductance-circuits-coupling",
+      "front": [
+        {
+          "type": "text",
+          "value": "What bounds mutual inductance?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lvert M\\rvert\\le\\sqrt{L_1L_2}"
+        },
+        {
+          "type": "text",
+          "value": "Reciprocal linear passive inductors; coupling coefficient magnitude ≤ 1."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-transformer",
+      "front": [
+        {
+          "type": "text",
+          "value": "Voltage and current ratios of ideal transformer?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V_2/V_1=N_2/N_1,\\quad I_2/I_1=N_1/N_2"
+        },
+        {
+          "type": "text",
+          "value": "AC operation, lossless ideal coupling; magnitudes."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-lc",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive ideal LC circuit equation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "L\\ddot q+q/C=0"
+        },
+        {
+          "type": "text",
+          "value": "Kirchhoff loop: inductor voltage plus capacitor voltage zero, with I = dq/dt."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "inductance-circuits-lc-frequency",
+      "front": [
+        {
+          "type": "text",
+          "value": "Natural frequency and period of ideal LC circuit?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\omega_0=1/\\sqrt{LC},\\quad T=2\\pi\\sqrt{LC}"
+        },
+        {
+          "type": "text",
+          "value": "Angular frequency rad/s, period s."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-lc-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does energy exchange in ideal LC circuit?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=q^2/(2C)+LI^2/2"
+        },
+        {
+          "type": "text",
+          "value": "Capacitor electric energy and inductor magnetic energy alternate; total constant."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "inductance-circuits-rlc",
+      "front": [
+        {
+          "type": "text",
+          "value": "Write driven series RLC equation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "L\\ddot q+R\\dot q+q/C=\\mathcal E(t)"
+        },
+        {
+          "type": "text",
+          "value": "q capacitor charge, I = dq/dt; source ε(t)."
+        },
+        {
+          "type": "svg",
+          "src": "assets/rlc.svg",
+          "alt": "rlc"
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-damping",
+      "front": [
+        {
+          "type": "text",
+          "value": "Classify free series RLC damping."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "α = R/(2L), ω₀ = 1/√LC. Under-, critical-, overdamping for α less than, equal to, greater than ω₀."
+        }
+      ],
+      "tags": [
+        "conditions"
+      ]
+    },
+    {
+      "id": "inductance-circuits-underdamped",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give free underdamped charge solution."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "q=Ae^{-\\alpha t}\\cos(\\omega_dt+\\phi),\\quad\\omega_d=\\sqrt{\\omega_0^2-\\alpha^2}"
+        },
+        {
+          "type": "text",
+          "value": "A and φ determined by initial charge/current."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-reactance",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give inductive and capacitive reactances."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "X_L=\\omega L,\\quad X_C=1/(\\omega C)"
+        },
+        {
+          "type": "text",
+          "value": "Ohms; sinusoidal steady state."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-impedance",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give magnitude of series RLC impedance and current amplitude."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Z=\\sqrt{R^2+(X_L-X_C)^2},\\quad I_0=V_0/Z"
+        },
+        {
+          "type": "text",
+          "value": "Sinusoidal steady state; V₀ source amplitude."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-resonance",
+      "front": [
+        {
+          "type": "text",
+          "value": "When does series RLC current resonate?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "At ω₀ = 1/√LC, reactances cancel and Z = R; finite R > 0."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "inductance-circuits-phase",
+      "front": [
+        {
+          "type": "text",
+          "value": "Phase of source voltage relative to current in series RLC?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\tan\\phi=(X_L-X_C)/R"
+        },
+        {
+          "type": "text",
+          "value": "Positive for inductive circuit, negative for capacitive circuit."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "inductance-circuits-calc-rl",
+      "front": [
+        {
+          "type": "text",
+          "value": "L = 0.2 H, R = 10 Ω. Find RL time constant."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "0.02 s."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "inductance-circuits-calc-lc",
+      "front": [
+        {
+          "type": "text",
+          "value": "L = 0.1 H, C = 10 μF. Find natural angular frequency."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "1000 rad/s."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --text: #1a1c23;
+  --muted: #5c6270;
+  --border: #dde0e6;
+  --accent: #3b5bdb;
+  --on-accent: #ffffff;
+  --again: #c92a2a;
+  --hard: #a85400;
+  --good: #25752f;
+  --easy: #1864ab;
+  color-scheme: light;
+  font-family: 'Noto Sans Variable', 'Noto Sans', sans-serif;
+  line-height: 1.5;
+}
+:root[data-theme='dark'] {
+  --bg: #121319;
+  --surface: #1c1e27;
+  --text: #e8e9ee;
+  --muted: #a2a8b8;
+  --border: #323645;
+  --accent: #91a7ff;
+  --on-accent: #10122a;
+  --again: #ff8787;
+  --hard: #ffc078;
+  --good: #8ce99a;
+  --easy: #74c0fc;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #121319;
+    --surface: #1c1e27;
+    --text: #e8e9ee;
+    --muted: #a2a8b8;
+    --border: #323645;
+    --accent: #91a7ff;
+    --on-accent: #10122a;
+    --again: #ff8787;
+    --hard: #ffc078;
+    --good: #8ce99a;
+    --easy: #74c0fc;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+a { color: var(--accent); }
+h1 { font-size: 1.4rem; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+#app {
+  max-width: 44rem;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: 0 max(0.75rem, env(safe-area-inset-right)) max(0.75rem, env(safe-area-inset-bottom))
+    max(0.75rem, env(safe-area-inset-left));
+}
+main { flex: 1; display: flex; flex-direction: column; }
+button, .button, input, select, textarea { font: inherit; color: inherit; }
+button, .button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  touch-action: manipulation;
+}
+button.primary, .button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+button:disabled { opacity: 0.45; cursor: default; }
+input[type='search'], input[type='number'], select, textarea {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  min-height: 2.75rem;
+}
+input[type='search'], textarea { width: 100%; }
+input[type='checkbox'] { width: 1.35rem; height: 1.35rem; accent-color: var(--accent); flex: none; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.tile {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  color: inherit;
+  text-decoration: none;
+}
+.tile .grow { flex: 1; min-width: 0; }
+.muted { color: var(--muted); font-size: 0.9rem; }
+.row { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+.badge { background: var(--accent); color: var(--on-accent); border-radius: 1rem; padding: 0.1rem 0.6rem; font-size: 0.85rem; white-space: nowrap; }
+.notice { background: var(--surface); border: 1px solid var(--accent); border-radius: 0.75rem; padding: 0.6rem 0.8rem; margin: 0.5rem 0; }
+
+/* Card content (HTML generated at build time). */
+.block { width: 100%; overflow-wrap: break-word; }
+.block p { margin: 0.5rem 0; }
+.block ul, .block ol { display: inline-block; text-align: left; margin: 0.5rem 0; }
+.block .word { font-size: 2rem; font-weight: 600; margin: 0.25rem 0; }
+.block .latin, .block .pos { color: var(--muted); margin: 0; }
+.block .pos { font-style: italic; }
+.block .example { margin-top: 1.25rem; font-size: 1.15rem; }
+.block .example-translation, .block .note { color: var(--muted); margin: 0.15rem 0; }
+.block .note { margin-top: 0.75rem; font-size: 0.9rem; }
+/* Wide formulas scroll inside the card instead of overflowing it. */
+.block .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.3rem 0; margin: 0.6rem 0; }
+.block figure { margin: 0.75rem 0; }
+.block figure svg { width: 100%; max-width: 22rem; max-height: 40vh; }
+.block figcaption { color: var(--muted); font-size: 0.9rem; }

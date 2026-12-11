@@ -1,0 +1,289 @@
+{
+  "id": "lecture-address-routine",
+  "title": "Мекенжай және күн тәртібі — Адрес и распорядок",
+  "description": "Недели 3–4: Мекенжай, Күн тәртібі",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-address-routine-001",
+      "kk": "мекенжай",
+      "ru": "адрес",
+      "en": "address"
+    },
+    {
+      "id": "lecture-address-routine-002",
+      "kk": "даңғыл",
+      "ru": "проспект",
+      "en": "avenue"
+    },
+    {
+      "id": "lecture-address-routine-003",
+      "kk": "пәтер",
+      "ru": "квартира",
+      "en": "apartment"
+    },
+    {
+      "id": "lecture-address-routine-004",
+      "kk": "аула",
+      "ru": "двор",
+      "en": "courtyard"
+    },
+    {
+      "id": "lecture-address-routine-005",
+      "kk": "ықшамаудан",
+      "ru": "микрорайон",
+      "en": "microdistrict"
+    },
+    {
+      "id": "lecture-address-routine-006",
+      "kk": "тұрғын үй",
+      "ru": "жилой дом",
+      "en": "residential building"
+    },
+    {
+      "id": "lecture-address-routine-007",
+      "kk": "қарсысында",
+      "ru": "напротив",
+      "en": "opposite"
+    },
+    {
+      "id": "lecture-address-routine-008",
+      "kk": "қарама-қарсы",
+      "ru": "напротив",
+      "en": "opposite"
+    },
+    {
+      "id": "lecture-address-routine-009",
+      "kk": "қасында",
+      "ru": "возле",
+      "en": "beside"
+    },
+    {
+      "id": "lecture-address-routine-010",
+      "kk": "орналасқан",
+      "ru": "расположен",
+      "en": "located"
+    },
+    {
+      "id": "lecture-address-routine-011",
+      "kk": "бұрылыс",
+      "ru": "поворот",
+      "en": "turn"
+    },
+    {
+      "id": "lecture-address-routine-012",
+      "kk": "жол сұрау",
+      "ru": "спрашивать дорогу",
+      "en": "ask for directions"
+    },
+    {
+      "id": "lecture-address-routine-013",
+      "kk": "күн тәртібі",
+      "ru": "распорядок дня",
+      "en": "daily routine"
+    },
+    {
+      "id": "lecture-address-routine-014",
+      "kk": "түсте",
+      "ru": "в полдень",
+      "en": "at noon"
+    },
+    {
+      "id": "lecture-address-routine-015",
+      "kk": "түстен кейін",
+      "ru": "после обеда",
+      "en": "in the afternoon"
+    },
+    {
+      "id": "lecture-address-routine-016",
+      "kk": "алдымен",
+      "ru": "сначала",
+      "en": "first"
+    },
+    {
+      "id": "lecture-address-routine-017",
+      "kk": "содан кейін",
+      "ru": "затем",
+      "en": "then"
+    },
+    {
+      "id": "lecture-address-routine-018",
+      "kk": "ерте",
+      "ru": "рано",
+      "en": "early"
+    },
+    {
+      "id": "lecture-address-routine-019",
+      "kk": "үнемі",
+      "ru": "постоянно",
+      "en": "constantly"
+    },
+    {
+      "id": "lecture-address-routine-020",
+      "kk": "күнде",
+      "ru": "каждый день",
+      "en": "every day"
+    },
+    {
+      "id": "lecture-address-routine-021",
+      "kk": "ояну",
+      "ru": "просыпаться",
+      "en": "wake up"
+    },
+    {
+      "id": "lecture-address-routine-022",
+      "kk": "жуыну",
+      "ru": "умываться",
+      "en": "wash oneself"
+    },
+    {
+      "id": "lecture-address-routine-023",
+      "kk": "киіну",
+      "ru": "одеваться",
+      "en": "get dressed"
+    },
+    {
+      "id": "lecture-address-routine-024",
+      "kk": "сабаққа бару",
+      "ru": "идти на занятия",
+      "en": "go to class"
+    },
+    {
+      "id": "lecture-address-routine-025",
+      "kk": "үй тапсырмасын орындау",
+      "ru": "выполнять домашнее задание",
+      "en": "do homework"
+    },
+    {
+      "id": "lecture-address-routine-026",
+      "kk": "ұйықтау",
+      "ru": "спать",
+      "en": "sleep"
+    },
+    {
+      "id": "lecture-address-routine-027",
+      "kk": "алдын ала",
+      "ru": "заранее",
+      "en": "in advance"
+    },
+    {
+      "id": "lecture-address-routine-028",
+      "kk": "жоспарлау",
+      "ru": "планировать",
+      "en": "plan"
+    },
+    {
+      "id": "lecture-address-routine-029",
+      "kk": "бірқалыпты",
+      "ru": "равномерно, однообразно",
+      "en": "steadily"
+    },
+    {
+      "id": "lecture-address-routine-030",
+      "kk": "тыныстау",
+      "ru": "дышать",
+      "en": "breathe"
+    },
+    {
+      "id": "lecture-address-routine-031",
+      "kk": "мұқият",
+      "ru": "внимательно",
+      "en": "attentively"
+    },
+    {
+      "id": "lecture-address-routine-032",
+      "kk": "мәлімет",
+      "ru": "сведения",
+      "en": "information"
+    },
+    {
+      "id": "lecture-address-routine-033",
+      "kk": "жазып алу",
+      "ru": "записывать",
+      "en": "write down"
+    },
+    {
+      "id": "lecture-address-routine-034",
+      "kk": "асхана",
+      "ru": "столовая",
+      "en": "canteen"
+    },
+    {
+      "id": "lecture-address-routine-035",
+      "kk": "жалғасу",
+      "ru": "продолжаться",
+      "en": "continue"
+    },
+    {
+      "id": "lecture-address-routine-036",
+      "kk": "аяқталу",
+      "ru": "заканчиваться",
+      "en": "end"
+    },
+    {
+      "id": "lecture-address-routine-037",
+      "kk": "үйге қайту",
+      "ru": "возвращаться домой",
+      "en": "return home"
+    },
+    {
+      "id": "lecture-address-routine-038",
+      "kk": "ұйықтауға жату",
+      "ru": "ложиться спать",
+      "en": "go to bed"
+    },
+    {
+      "id": "lecture-address-routine-039",
+      "kk": "міндет",
+      "ru": "обязанность",
+      "en": "duty"
+    },
+    {
+      "id": "lecture-address-routine-040",
+      "kk": "уақытында",
+      "ru": "вовремя",
+      "en": "on time"
+    },
+    {
+      "id": "lecture-address-routine-041",
+      "kk": "мүмкіндік табу",
+      "ru": "находить возможность",
+      "en": "find an opportunity"
+    },
+    {
+      "id": "lecture-address-routine-042",
+      "kk": "кеңсе",
+      "ru": "офис",
+      "en": "office"
+    },
+    {
+      "id": "lecture-address-routine-043",
+      "kk": "үйді жинау",
+      "ru": "убирать дом",
+      "en": "tidy the house"
+    },
+    {
+      "id": "lecture-address-routine-044",
+      "kk": "мейірімді",
+      "ru": "добрый",
+      "en": "kind"
+    },
+    {
+      "id": "lecture-address-routine-045",
+      "kk": "босау",
+      "ru": "освобождаться",
+      "en": "become free"
+    }
+  ]
+}

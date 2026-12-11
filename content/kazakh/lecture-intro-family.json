@@ -1,0 +1,229 @@
+{
+  "id": "lecture-intro-family",
+  "title": "Танысу және отбасы — Знакомство и семья",
+  "description": "Недели 1–2: Танысу, Мен және менің отбасым",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-intro-family-001",
+      "kk": "Сәлеметсіз бе?",
+      "ru": "Здравствуйте",
+      "en": "Hello (formal)"
+    },
+    {
+      "id": "lecture-intro-family-002",
+      "kk": "Қайырлы таң!",
+      "ru": "Доброе утро",
+      "en": "Good morning"
+    },
+    {
+      "id": "lecture-intro-family-003",
+      "kk": "Қайырлы күн!",
+      "ru": "Добрый день",
+      "en": "Good afternoon"
+    },
+    {
+      "id": "lecture-intro-family-004",
+      "kk": "Қайырлы кеш!",
+      "ru": "Добрый вечер",
+      "en": "Good evening"
+    },
+    {
+      "id": "lecture-intro-family-005",
+      "kk": "Сау болыңыз!",
+      "ru": "До свидания",
+      "en": "Goodbye (formal)"
+    },
+    {
+      "id": "lecture-intro-family-006",
+      "kk": "Көріскенше!",
+      "ru": "До встречи",
+      "en": "See you"
+    },
+    {
+      "id": "lecture-intro-family-007",
+      "kk": "Ертеңге дейін!",
+      "ru": "До завтра",
+      "en": "See you tomorrow"
+    },
+    {
+      "id": "lecture-intro-family-008",
+      "kk": "Қалыңыз қалай?",
+      "ru": "Как ваши дела?",
+      "en": "How are you?"
+    },
+    {
+      "id": "lecture-intro-family-009",
+      "kk": "Не жаңалық?",
+      "ru": "Что нового?",
+      "en": "What's new?"
+    },
+    {
+      "id": "lecture-intro-family-010",
+      "kk": "арман",
+      "ru": "мечта",
+      "en": "dream"
+    },
+    {
+      "id": "lecture-intro-family-011",
+      "kk": "мақсат",
+      "ru": "цель",
+      "en": "goal"
+    },
+    {
+      "id": "lecture-intro-family-012",
+      "kk": "мамандық",
+      "ru": "специальность",
+      "en": "specialization"
+    },
+    {
+      "id": "lecture-intro-family-013",
+      "kk": "танысу",
+      "ru": "знакомиться",
+      "en": "get acquainted"
+    },
+    {
+      "id": "lecture-intro-family-014",
+      "kk": "тану",
+      "ru": "узнавать",
+      "en": "recognize"
+    },
+    {
+      "id": "lecture-intro-family-015",
+      "kk": "таныстыру",
+      "ru": "знакомить, представлять",
+      "en": "introduce"
+    },
+    {
+      "id": "lecture-intro-family-016",
+      "kk": "Сізбен танысқаныма қуаныштымын",
+      "ru": "Рад познакомиться с вами",
+      "en": "Nice to meet you"
+    },
+    {
+      "id": "lecture-intro-family-017",
+      "kk": "құрбы",
+      "ru": "подруга, ровесница",
+      "en": "female friend, peer"
+    },
+    {
+      "id": "lecture-intro-family-018",
+      "kk": "күйеу",
+      "ru": "муж",
+      "en": "husband"
+    },
+    {
+      "id": "lecture-intro-family-019",
+      "kk": "әйел",
+      "ru": "женщина, жена",
+      "en": "woman, wife"
+    },
+    {
+      "id": "lecture-intro-family-020",
+      "kk": "немере",
+      "ru": "внук или внучка",
+      "en": "grandchild"
+    },
+    {
+      "id": "lecture-intro-family-021",
+      "kk": "бауыр",
+      "ru": "брат или сестра, близкий родственник",
+      "en": "sibling, close relative"
+    },
+    {
+      "id": "lecture-intro-family-022",
+      "kk": "зейнеткер",
+      "ru": "пенсионер",
+      "en": "pensioner"
+    },
+    {
+      "id": "lecture-intro-family-023",
+      "kk": "тұрғын",
+      "ru": "житель",
+      "en": "resident"
+    },
+    {
+      "id": "lecture-intro-family-024",
+      "kk": "шағын",
+      "ru": "небольшой",
+      "en": "small"
+    },
+    {
+      "id": "lecture-intro-family-025",
+      "kk": "тату",
+      "ru": "дружный",
+      "en": "close-knit"
+    },
+    {
+      "id": "lecture-intro-family-026",
+      "kk": "көрші",
+      "ru": "сосед",
+      "en": "neighbor"
+    },
+    {
+      "id": "lecture-intro-family-027",
+      "kk": "лауазым",
+      "ru": "должность",
+      "en": "position"
+    },
+    {
+      "id": "lecture-intro-family-028",
+      "kk": "елші",
+      "ru": "посол",
+      "en": "ambassador"
+    },
+    {
+      "id": "lecture-intro-family-029",
+      "kk": "жолсапар",
+      "ru": "поездка",
+      "en": "trip"
+    },
+    {
+      "id": "lecture-intro-family-030",
+      "kk": "сүлгі",
+      "ru": "полотенце",
+      "en": "towel"
+    },
+    {
+      "id": "lecture-intro-family-031",
+      "kk": "айна",
+      "ru": "зеркало",
+      "en": "mirror"
+    },
+    {
+      "id": "lecture-intro-family-032",
+      "kk": "сөре",
+      "ru": "полка",
+      "en": "shelf"
+    },
+    {
+      "id": "lecture-intro-family-033",
+      "kk": "қағаз",
+      "ru": "бумага",
+      "en": "paper"
+    },
+    {
+      "id": "lecture-intro-family-034",
+      "kk": "жастық",
+      "ru": "подушка",
+      "en": "pillow"
+    },
+    {
+      "id": "lecture-intro-family-035",
+      "kk": "сөздік",
+      "ru": "словарь",
+      "en": "dictionary"
+    }
+  ]
+}

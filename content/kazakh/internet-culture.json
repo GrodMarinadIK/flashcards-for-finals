@@ -1,0 +1,246 @@
+{
+  "id": "internet-culture",
+  "title": "Әлеуметтік желі және мәдениет — Интернет и культура",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "internet-culture-001",
+      "kk": "әлеуметтік желі",
+      "ru": "социальная сеть",
+      "en": "social network"
+    },
+    {
+      "id": "internet-culture-002",
+      "kk": "ғаламтор",
+      "ru": "интернет",
+      "en": "internet"
+    },
+    {
+      "id": "internet-culture-003",
+      "kk": "ақпарат",
+      "ru": "информация",
+      "en": "information"
+    },
+    {
+      "id": "internet-culture-004",
+      "kk": "хабарлама",
+      "ru": "сообщение",
+      "en": "message"
+    },
+    {
+      "id": "internet-culture-005",
+      "kk": "жаңалық",
+      "ru": "новость",
+      "en": "news"
+    },
+    {
+      "id": "internet-culture-006",
+      "kk": "жариялау",
+      "ru": "публиковать",
+      "en": "to publish"
+    },
+    {
+      "id": "internet-culture-007",
+      "kk": "бөлісу",
+      "ru": "делиться",
+      "en": "to share"
+    },
+    {
+      "id": "internet-culture-008",
+      "kk": "іздеу",
+      "ru": "искать",
+      "en": "to search"
+    },
+    {
+      "id": "internet-culture-009",
+      "kk": "жүктеу",
+      "ru": "загружать",
+      "en": "to load; download"
+    },
+    {
+      "id": "internet-culture-010",
+      "kk": "тіркелу",
+      "ru": "регистрироваться",
+      "en": "to register"
+    },
+    {
+      "id": "internet-culture-011",
+      "kk": "құпиясөз",
+      "ru": "пароль",
+      "en": "password"
+    },
+    {
+      "id": "internet-culture-012",
+      "kk": "уақыт бөлу",
+      "ru": "уделять время",
+      "en": "to devote time"
+    },
+    {
+      "id": "internet-culture-013",
+      "kk": "уақытты үнемдеу",
+      "ru": "экономить время",
+      "en": "to save time"
+    },
+    {
+      "id": "internet-culture-014",
+      "kk": "көзқарас",
+      "ru": "точка зрения",
+      "en": "viewpoint"
+    },
+    {
+      "id": "internet-culture-015",
+      "kk": "пікір",
+      "ru": "мнение; комментарий",
+      "en": "opinion; comment"
+    },
+    {
+      "id": "internet-culture-016",
+      "kk": "қарым-қатынас",
+      "ru": "общение; отношения",
+      "en": "communication; relationship"
+    },
+    {
+      "id": "internet-culture-017",
+      "kk": "байланыс",
+      "ru": "связь",
+      "en": "connection"
+    },
+    {
+      "id": "internet-culture-018",
+      "kk": "қоңырау шалу",
+      "ru": "звонить",
+      "en": "to call"
+    },
+    {
+      "id": "internet-culture-019",
+      "kk": "хабарласу",
+      "ru": "связаться",
+      "en": "to contact"
+    },
+    {
+      "id": "internet-culture-020",
+      "kk": "мәдениет",
+      "ru": "культура",
+      "en": "culture"
+    },
+    {
+      "id": "internet-culture-021",
+      "kk": "өнер",
+      "ru": "искусство",
+      "en": "art"
+    },
+    {
+      "id": "internet-culture-022",
+      "kk": "көрермен",
+      "ru": "зритель",
+      "en": "spectator"
+    },
+    {
+      "id": "internet-culture-023",
+      "kk": "әнші",
+      "ru": "певец",
+      "en": "singer"
+    },
+    {
+      "id": "internet-culture-024",
+      "kk": "жазушы",
+      "ru": "писатель",
+      "en": "writer"
+    },
+    {
+      "id": "internet-culture-025",
+      "kk": "суретші",
+      "ru": "художник",
+      "en": "artist"
+    },
+    {
+      "id": "internet-culture-026",
+      "kk": "сахна",
+      "ru": "сцена",
+      "en": "stage"
+    },
+    {
+      "id": "internet-culture-027",
+      "kk": "билет",
+      "ru": "билет",
+      "en": "ticket"
+    },
+    {
+      "id": "internet-culture-028",
+      "kk": "шара",
+      "ru": "мероприятие; мера",
+      "en": "event; measure"
+    },
+    {
+      "id": "internet-culture-029",
+      "kk": "кеш",
+      "ru": "вечер; мероприятие",
+      "en": "evening; event"
+    },
+    {
+      "id": "internet-culture-030",
+      "kk": "өткізу",
+      "ru": "проводить",
+      "en": "to hold; spend"
+    },
+    {
+      "id": "internet-culture-031",
+      "kk": "қатысу",
+      "ru": "участвовать",
+      "en": "to participate"
+    },
+    {
+      "id": "internet-culture-032",
+      "kk": "шақыру",
+      "ru": "приглашать",
+      "en": "to invite"
+    },
+    {
+      "id": "internet-culture-033",
+      "kk": "тамашалау",
+      "ru": "смотреть с удовольствием",
+      "en": "to enjoy watching"
+    },
+    {
+      "id": "internet-culture-034",
+      "kk": "ұнау",
+      "ru": "нравиться",
+      "en": "to like"
+    },
+    {
+      "id": "internet-culture-035",
+      "kk": "ерекше",
+      "ru": "особенный",
+      "en": "special"
+    },
+    {
+      "id": "internet-culture-036",
+      "kk": "дәстүр",
+      "ru": "традиция",
+      "en": "tradition"
+    },
+    {
+      "id": "internet-culture-037",
+      "kk": "мереке",
+      "ru": "праздник",
+      "en": "holiday"
+    },
+    {
+      "id": "internet-culture-038",
+      "kk": "тарих",
+      "ru": "история",
+      "en": "history"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "family-leisure",
+  "title": "Отбасы және бос уақыт — Семья и досуг",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "family-leisure-001",
+      "kk": "отбасы",
+      "ru": "семья",
+      "en": "family"
+    },
+    {
+      "id": "family-leisure-002",
+      "kk": "ата-ана",
+      "ru": "родители",
+      "en": "parents"
+    },
+    {
+      "id": "family-leisure-003",
+      "kk": "әке",
+      "ru": "отец",
+      "en": "father"
+    },
+    {
+      "id": "family-leisure-004",
+      "kk": "ана",
+      "ru": "мать",
+      "en": "mother"
+    },
+    {
+      "id": "family-leisure-005",
+      "kk": "ата",
+      "ru": "дедушка",
+      "en": "grandfather"
+    },
+    {
+      "id": "family-leisure-006",
+      "kk": "әже",
+      "ru": "бабушка",
+      "en": "grandmother"
+    },
+    {
+      "id": "family-leisure-007",
+      "kk": "аға",
+      "ru": "старший брат",
+      "en": "older brother"
+    },
+    {
+      "id": "family-leisure-008",
+      "kk": "іні",
+      "ru": "младший брат (для мужчины)",
+      "en": "younger brother"
+    },
+    {
+      "id": "family-leisure-009",
+      "kk": "әпке",
+      "ru": "старшая сестра",
+      "en": "older sister"
+    },
+    {
+      "id": "family-leisure-010",
+      "kk": "қарындас",
+      "ru": "младшая сестра (для мужчины)",
+      "en": "younger sister"
+    },
+    {
+      "id": "family-leisure-011",
+      "kk": "сіңлі",
+      "ru": "младшая сестра (для женщины)",
+      "en": "younger sister"
+    },
+    {
+      "id": "family-leisure-012",
+      "kk": "туыс",
+      "ru": "родственник",
+      "en": "relative"
+    },
+    {
+      "id": "family-leisure-013",
+      "kk": "бала",
+      "ru": "ребёнок",
+      "en": "child"
+    },
+    {
+      "id": "family-leisure-014",
+      "kk": "ұл",
+      "ru": "сын; мальчик",
+      "en": "son; boy"
+    },
+    {
+      "id": "family-leisure-015",
+      "kk": "қыз",
+      "ru": "дочь; девочка",
+      "en": "daughter; girl"
+    },
+    {
+      "id": "family-leisure-016",
+      "kk": "үйлену",
+      "ru": "жениться",
+      "en": "to get married (man)"
+    },
+    {
+      "id": "family-leisure-017",
+      "kk": "сыйлау",
+      "ru": "уважать; дарить",
+      "en": "to respect; to give as a gift"
+    },
+    {
+      "id": "family-leisure-018",
+      "kk": "қамқорлық жасау",
+      "ru": "заботиться",
+      "en": "to take care of"
+    },
+    {
+      "id": "family-leisure-019",
+      "kk": "тәрбиелеу",
+      "ru": "воспитывать",
+      "en": "to raise"
+    },
+    {
+      "id": "family-leisure-020",
+      "kk": "өсіру",
+      "ru": "растить",
+      "en": "to bring up"
+    },
+    {
+      "id": "family-leisure-021",
+      "kk": "ренжіту",
+      "ru": "обижать",
+      "en": "to upset"
+    },
+    {
+      "id": "family-leisure-022",
+      "kk": "ұмыту",
+      "ru": "забывать",
+      "en": "to forget"
+    },
+    {
+      "id": "family-leisure-023",
+      "kk": "естен шығармау",
+      "ru": "не забывать",
+      "en": "to keep in mind"
+    },
+    {
+      "id": "family-leisure-024",
+      "kk": "өсиет",
+      "ru": "наставление; завещание",
+      "en": "advice; testament"
+    },
+    {
+      "id": "family-leisure-025",
+      "kk": "еңбек сіңіру",
+      "ru": "вкладывать труд; заслужить",
+      "en": "to devote effort"
+    },
+    {
+      "id": "family-leisure-026",
+      "kk": "бос уақыт",
+      "ru": "свободное время",
+      "en": "free time"
+    },
+    {
+      "id": "family-leisure-027",
+      "kk": "уақыт өткізу",
+      "ru": "проводить время",
+      "en": "to spend time"
+    },
+    {
+      "id": "family-leisure-028",
+      "kk": "демалу",
+      "ru": "отдыхать",
+      "en": "to rest"
+    },
+    {
+      "id": "family-leisure-029",
+      "kk": "серуендеу",
+      "ru": "гулять",
+      "en": "to go for a walk"
+    },
+    {
+      "id": "family-leisure-030",
+      "kk": "қызығушылық",
+      "ru": "интерес",
+      "en": "interest"
+    },
+    {
+      "id": "family-leisure-031",
+      "kk": "әуес болу",
+      "ru": "увлекаться",
+      "en": "to be fond of"
+    },
+    {
+      "id": "family-leisure-032",
+      "kk": "пайда",
+      "ru": "польза",
+      "en": "benefit"
+    },
+    {
+      "id": "family-leisure-033",
+      "kk": "пайдалы",
+      "ru": "полезный",
+      "en": "useful"
+    },
+    {
+      "id": "family-leisure-034",
+      "kk": "таңдау",
+      "ru": "выбирать",
+      "en": "to choose"
+    },
+    {
+      "id": "family-leisure-035",
+      "kk": "кітап оқу",
+      "ru": "читать книгу",
+      "en": "to read a book"
+    },
+    {
+      "id": "family-leisure-036",
+      "kk": "ән тыңдау",
+      "ru": "слушать песни",
+      "en": "to listen to songs"
+    },
+    {
+      "id": "family-leisure-037",
+      "kk": "спортпен айналысу",
+      "ru": "заниматься спортом",
+      "en": "to do sports"
+    },
+    {
+      "id": "family-leisure-038",
+      "kk": "бағдарламалау",
+      "ru": "программирование",
+      "en": "programming"
+    },
+    {
+      "id": "family-leisure-039",
+      "kk": "қабілет",
+      "ru": "способность",
+      "en": "ability"
+    },
+    {
+      "id": "family-leisure-040",
+      "kk": "дамыту",
+      "ru": "развивать",
+      "en": "to develop"
+    },
+    {
+      "id": "family-leisure-041",
+      "kk": "бірге",
+      "ru": "вместе",
+      "en": "together"
+    },
+    {
+      "id": "family-leisure-042",
+      "kk": "кездесу",
+      "ru": "встречаться",
+      "en": "to meet"
+    },
+    {
+      "id": "family-leisure-043",
+      "kk": "қонаққа бару",
+      "ru": "ходить в гости",
+      "en": "to visit someone"
+    }
+  ]
+}

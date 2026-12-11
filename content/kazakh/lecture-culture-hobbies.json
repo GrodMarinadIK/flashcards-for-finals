@@ -1,0 +1,295 @@
+{
+  "id": "lecture-culture-hobbies",
+  "title": "Мәдени орындар және әуестік — Культура и хобби",
+  "description": "Недели 12–13: Қоғамдық-мәдени орындар, Менің сүйікті ісім",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-culture-hobbies-001",
+      "kk": "саяхат",
+      "ru": "путешествие",
+      "en": "travel"
+    },
+    {
+      "id": "lecture-culture-hobbies-002",
+      "kk": "ескерткіш",
+      "ru": "памятник",
+      "en": "monument"
+    },
+    {
+      "id": "lecture-culture-hobbies-003",
+      "kk": "мейрамхана",
+      "ru": "ресторан",
+      "en": "restaurant"
+    },
+    {
+      "id": "lecture-culture-hobbies-004",
+      "kk": "кинотеатр",
+      "ru": "кинотеатр",
+      "en": "cinema"
+    },
+    {
+      "id": "lecture-culture-hobbies-005",
+      "kk": "театр",
+      "ru": "театр",
+      "en": "theater"
+    },
+    {
+      "id": "lecture-culture-hobbies-006",
+      "kk": "концерт залы",
+      "ru": "концертный зал",
+      "en": "concert hall"
+    },
+    {
+      "id": "lecture-culture-hobbies-007",
+      "kk": "мұрағат",
+      "ru": "архив",
+      "en": "archive"
+    },
+    {
+      "id": "lecture-culture-hobbies-008",
+      "kk": "өнерпаз",
+      "ru": "артист, талантливый человек",
+      "en": "performer"
+    },
+    {
+      "id": "lecture-culture-hobbies-009",
+      "kk": "жиналу",
+      "ru": "собираться",
+      "en": "gather"
+    },
+    {
+      "id": "lecture-culture-hobbies-010",
+      "kk": "әуестік",
+      "ru": "увлечение",
+      "en": "hobby"
+    },
+    {
+      "id": "lecture-culture-hobbies-011",
+      "kk": "құштарлық",
+      "ru": "страсть, сильное увлечение",
+      "en": "passion"
+    },
+    {
+      "id": "lecture-culture-hobbies-012",
+      "kk": "құмарлық",
+      "ru": "увлечённость, страсть",
+      "en": "passion"
+    },
+    {
+      "id": "lecture-culture-hobbies-013",
+      "kk": "ермек",
+      "ru": "развлечение, занятие для досуга",
+      "en": "pastime"
+    },
+    {
+      "id": "lecture-culture-hobbies-014",
+      "kk": "айналысу",
+      "ru": "заниматься",
+      "en": "engage in"
+    },
+    {
+      "id": "lecture-culture-hobbies-015",
+      "kk": "қызығу",
+      "ru": "интересоваться",
+      "en": "be interested"
+    },
+    {
+      "id": "lecture-culture-hobbies-016",
+      "kk": "ойлану",
+      "ru": "размышлять",
+      "en": "think"
+    },
+    {
+      "id": "lecture-culture-hobbies-017",
+      "kk": "өкіну",
+      "ru": "сожалеть",
+      "en": "regret"
+    },
+    {
+      "id": "lecture-culture-hobbies-018",
+      "kk": "табу",
+      "ru": "находить",
+      "en": "find"
+    },
+    {
+      "id": "lecture-culture-hobbies-019",
+      "kk": "пайда болу",
+      "ru": "возникать",
+      "en": "arise"
+    },
+    {
+      "id": "lecture-culture-hobbies-020",
+      "kk": "өзін жетілдіру",
+      "ru": "самосовершенствоваться",
+      "en": "improve oneself"
+    },
+    {
+      "id": "lecture-culture-hobbies-021",
+      "kk": "тәсіл",
+      "ru": "способ",
+      "en": "method"
+    },
+    {
+      "id": "lecture-culture-hobbies-022",
+      "kk": "бірегей",
+      "ru": "уникальный",
+      "en": "unique"
+    },
+    {
+      "id": "lecture-culture-hobbies-023",
+      "kk": "ақыл",
+      "ru": "ум, разум",
+      "en": "intellect"
+    },
+    {
+      "id": "lecture-culture-hobbies-024",
+      "kk": "ән айту",
+      "ru": "петь",
+      "en": "sing"
+    },
+    {
+      "id": "lecture-culture-hobbies-025",
+      "kk": "билеу",
+      "ru": "танцевать",
+      "en": "dance"
+    },
+    {
+      "id": "lecture-culture-hobbies-026",
+      "kk": "жүзу",
+      "ru": "плавать",
+      "en": "swim"
+    },
+    {
+      "id": "lecture-culture-hobbies-027",
+      "kk": "сурет салу",
+      "ru": "рисовать",
+      "en": "draw"
+    },
+    {
+      "id": "lecture-culture-hobbies-028",
+      "kk": "домбыра ойнау",
+      "ru": "играть на домбре",
+      "en": "play the dombra"
+    },
+    {
+      "id": "lecture-culture-hobbies-029",
+      "kk": "музыкалық аспап",
+      "ru": "музыкальный инструмент",
+      "en": "musical instrument"
+    },
+    {
+      "id": "lecture-culture-hobbies-030",
+      "kk": "өлең жазу",
+      "ru": "писать стихи",
+      "en": "write poetry"
+    },
+    {
+      "id": "lecture-culture-hobbies-031",
+      "kk": "сурет түсіру",
+      "ru": "фотографировать",
+      "en": "take a picture"
+    },
+    {
+      "id": "lecture-culture-hobbies-032",
+      "kk": "қолынан келу",
+      "ru": "уметь, быть по силам",
+      "en": "be capable of"
+    },
+    {
+      "id": "lecture-culture-hobbies-033",
+      "kk": "шұғылдану",
+      "ru": "заниматься",
+      "en": "engage in"
+    },
+    {
+      "id": "lecture-culture-hobbies-034",
+      "kk": "есте сақтау қабілеті",
+      "ru": "способность запоминать",
+      "en": "memory ability"
+    },
+    {
+      "id": "lecture-culture-hobbies-035",
+      "kk": "жаттығу",
+      "ru": "упражнение",
+      "en": "exercise"
+    },
+    {
+      "id": "lecture-culture-hobbies-036",
+      "kk": "жалығу",
+      "ru": "скучать, уставать от занятия",
+      "en": "get bored"
+    },
+    {
+      "id": "lecture-culture-hobbies-037",
+      "kk": "қажеттілік",
+      "ru": "потребность",
+      "en": "need"
+    },
+    {
+      "id": "lecture-culture-hobbies-038",
+      "kk": "сүйіспеншілік",
+      "ru": "любовь",
+      "en": "love"
+    },
+    {
+      "id": "lecture-culture-hobbies-039",
+      "kk": "береке",
+      "ru": "благополучие, достаток",
+      "en": "prosperity"
+    },
+    {
+      "id": "lecture-culture-hobbies-040",
+      "kk": "балғын",
+      "ru": "свежий",
+      "en": "fresh"
+    },
+    {
+      "id": "lecture-culture-hobbies-041",
+      "kk": "үлгерім",
+      "ru": "успеваемость",
+      "en": "academic performance"
+    },
+    {
+      "id": "lecture-culture-hobbies-042",
+      "kk": "жетілу",
+      "ru": "развиваться, созревать",
+      "en": "develop, mature"
+    },
+    {
+      "id": "lecture-culture-hobbies-043",
+      "kk": "қолға алу",
+      "ru": "браться за дело",
+      "en": "take up"
+    },
+    {
+      "id": "lecture-culture-hobbies-044",
+      "kk": "әдетке айналдыру",
+      "ru": "превращать в привычку",
+      "en": "make a habit of"
+    },
+    {
+      "id": "lecture-culture-hobbies-045",
+      "kk": "кепіл",
+      "ru": "гарантия",
+      "en": "guarantee"
+    },
+    {
+      "id": "lecture-culture-hobbies-046",
+      "kk": "айырмашылық",
+      "ru": "различие",
+      "en": "difference"
+    }
+  ]
+}

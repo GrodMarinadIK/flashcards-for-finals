@@ -1,0 +1,175 @@
+{
+  "id": "lecture-shopping-media",
+  "title": "Сауда және әлеуметтік желі — Торговля и соцсети",
+  "description": "Недели 10–11: Сауда үйінде, Әлеуметтік желілер",
+  "tags": [
+    "lecture",
+    "exam"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "lecture-shopping-media-001",
+      "kk": "тауар",
+      "ru": "товар",
+      "en": "goods"
+    },
+    {
+      "id": "lecture-shopping-media-002",
+      "kk": "құн",
+      "ru": "стоимость",
+      "en": "cost"
+    },
+    {
+      "id": "lecture-shopping-media-003",
+      "kk": "таразы",
+      "ru": "весы",
+      "en": "scales"
+    },
+    {
+      "id": "lecture-shopping-media-004",
+      "kk": "өлшеу",
+      "ru": "измерять, взвешивать",
+      "en": "measure, weigh"
+    },
+    {
+      "id": "lecture-shopping-media-005",
+      "kk": "бөліп төлеу",
+      "ru": "платить частями",
+      "en": "pay in installments"
+    },
+    {
+      "id": "lecture-shopping-media-006",
+      "kk": "қолма-қол төлеу",
+      "ru": "платить наличными",
+      "en": "pay in cash"
+    },
+    {
+      "id": "lecture-shopping-media-007",
+      "kk": "азық-түлік",
+      "ru": "продовольствие",
+      "en": "groceries"
+    },
+    {
+      "id": "lecture-shopping-media-008",
+      "kk": "біршама",
+      "ru": "довольно, в некоторой степени",
+      "en": "somewhat"
+    },
+    {
+      "id": "lecture-shopping-media-009",
+      "kk": "едәуір",
+      "ru": "значительно",
+      "en": "considerably"
+    },
+    {
+      "id": "lecture-shopping-media-010",
+      "kk": "тым",
+      "ru": "слишком",
+      "en": "too"
+    },
+    {
+      "id": "lecture-shopping-media-011",
+      "kk": "аздап",
+      "ru": "немного",
+      "en": "a little"
+    },
+    {
+      "id": "lecture-shopping-media-012",
+      "kk": "өте",
+      "ru": "очень",
+      "en": "very"
+    },
+    {
+      "id": "lecture-shopping-media-013",
+      "kk": "парақша",
+      "ru": "страница",
+      "en": "page"
+    },
+    {
+      "id": "lecture-shopping-media-014",
+      "kk": "жасанды интеллект",
+      "ru": "искусственный интеллект",
+      "en": "artificial intelligence"
+    },
+    {
+      "id": "lecture-shopping-media-015",
+      "kk": "лүпіл",
+      "ru": "лайк",
+      "en": "like"
+    },
+    {
+      "id": "lecture-shopping-media-016",
+      "kk": "жазылу",
+      "ru": "подписываться",
+      "en": "subscribe"
+    },
+    {
+      "id": "lecture-shopping-media-017",
+      "kk": "жазылушы",
+      "ru": "подписчик",
+      "en": "subscriber"
+    },
+    {
+      "id": "lecture-shopping-media-018",
+      "kk": "қолданушы",
+      "ru": "пользователь",
+      "en": "user"
+    },
+    {
+      "id": "lecture-shopping-media-019",
+      "kk": "бейнеролик түсіру",
+      "ru": "снимать видеоролик",
+      "en": "shoot a video"
+    },
+    {
+      "id": "lecture-shopping-media-020",
+      "kk": "бұғаттау",
+      "ru": "блокировать",
+      "en": "block"
+    },
+    {
+      "id": "lecture-shopping-media-021",
+      "kk": "тікелей эфир",
+      "ru": "прямой эфир",
+      "en": "live broadcast"
+    },
+    {
+      "id": "lecture-shopping-media-022",
+      "kk": "қаралым",
+      "ru": "просмотр",
+      "en": "view"
+    },
+    {
+      "id": "lecture-shopping-media-023",
+      "kk": "пікір қалдыру",
+      "ru": "оставлять комментарий",
+      "en": "leave a comment"
+    },
+    {
+      "id": "lecture-shopping-media-024",
+      "kk": "дәлел келтіру",
+      "ru": "приводить аргумент",
+      "en": "provide evidence"
+    },
+    {
+      "id": "lecture-shopping-media-025",
+      "kk": "қалау",
+      "ru": "желание, желать",
+      "en": "desire, wish"
+    },
+    {
+      "id": "lecture-shopping-media-026",
+      "kk": "тілек",
+      "ru": "пожелание, желание",
+      "en": "wish"
+    }
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "id": "energy-momentum",
+  "title": "Work, Energy, Momentum and Collisions",
+  "description": "Physics I — Week 2. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-2"
+  ],
+  "cards": [
+    {
+      "id": "energy-momentum-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define mechanical work."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=\\int_A^B\\vec F\\cdot d\\vec r"
+        },
+        {
+          "type": "text",
+          "value": "Scalar energy transfer by force along displacement; joule (J = N·m)."
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-constant-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Work by a constant force at angle θ to displacement?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W=Fd\\cos\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Positive for acute θ, zero for perpendicular, negative for obtuse."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-spring-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive work done by a spring from x₁ to x₂."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W_s=\\int_{x_1}^{x_2}-kx\\,dx=\\tfrac12k(x_1^2-x_2^2)"
+        },
+        {
+          "type": "text",
+          "value": "Integrate restoring force, not the external stretching force."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "energy-momentum-kinetic",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define kinetic energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "K=\\tfrac12mv^2"
+        },
+        {
+          "type": "text",
+          "value": "Energy associated with motion, scalar in J; classical formula."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "energy-momentum-work-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "State and derive the work–energy theorem."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W_{net}=\\int m\\vec v\\cdot d\\vec v=K_f-K_i"
+        },
+        {
+          "type": "text",
+          "value": "For constant mass, substitute F = ma and a·dr = v·dv."
+        }
+      ],
+      "tags": [
+        "law",
+        "derivation"
+      ]
+    },
+    {
+      "id": "energy-momentum-power",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define average and instantaneous power."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "P_{avg}=W/\\Delta t,\\quad P=\\vec F\\cdot\\vec v"
+        },
+        {
+          "type": "text",
+          "value": "Rate of work or energy transfer; watt (W = J/s)."
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-potential",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is potential energy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "W_c=-\\Delta U"
+        },
+        {
+          "type": "text",
+          "value": "Energy associated with configuration under conservative interactions; J. Only differences matter."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "energy-momentum-potential-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate conservative force to potential energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=-\\nabla U"
+        },
+        {
+          "type": "text",
+          "value": "Force points toward decreasing potential energy."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-gravity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Gravitational potential energy near Earth?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=mgh"
+        },
+        {
+          "type": "text",
+          "value": "Uniform g and arbitrary reference height."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-elastic",
+      "front": [
+        {
+          "type": "text",
+          "value": "Elastic potential energy of a Hookean spring?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=\\tfrac12kx^2"
+        },
+        {
+          "type": "text",
+          "value": "Stored energy relative to relaxed length."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-conservative",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define conservative force."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Work is path independent and zero around a closed path; examples: ideal spring, gravity."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "energy-momentum-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "When is mechanical energy conserved?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "K_i+U_i=K_f+U_f"
+        },
+        {
+          "type": "text",
+          "value": "When net work by nonconservative forces is zero."
+        }
+      ],
+      "tags": [
+        "law",
+        "conditions"
+      ]
+    },
+    {
+      "id": "energy-momentum-nonconservative",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does friction change mechanical energy?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta(K+U)=W_{nc}"
+        },
+        {
+          "type": "text",
+          "value": "Mechanical energy changes by nonconservative work; total energy is conserved when thermal energy is included."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "energy-momentum-momentum",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define linear momentum."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec p=m\\vec v"
+        },
+        {
+          "type": "text",
+          "value": "Vector, kg·m/s."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units"
+      ]
+    },
+    {
+      "id": "energy-momentum-impulse",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define impulse and impulse–momentum theorem."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec J=\\int\\vec F\\,dt=\\Delta\\vec p"
+        },
+        {
+          "type": "text",
+          "value": "Vector integral of force; N·s = kg·m/s."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "energy-momentum-momentum-conservation",
+      "front": [
+        {
+          "type": "text",
+          "value": "When is total momentum conserved?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sum\\vec p_i=\\sum\\vec p_f"
+        },
+        {
+          "type": "text",
+          "value": "When net external impulse is zero."
+        }
+      ],
+      "tags": [
+        "law",
+        "conditions"
+      ]
+    },
+    {
+      "id": "energy-momentum-elastic-collision",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is an elastic collision?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Total momentum and total kinetic energy are conserved for an isolated system."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "energy-momentum-inelastic",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is an inelastic collision?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Momentum conserved in isolated system, kinetic energy not conserved; perfectly inelastic objects stick together."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "energy-momentum-stick",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive common velocity after perfectly inelastic collision."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v_f=\\frac{m_1v_1+m_2v_2}{m_1+m_2}"
+        },
+        {
+          "type": "text",
+          "value": "Use momentum conservation."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "energy-momentum-elastic-1d",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give final velocities in a 1D elastic collision."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v_1'=\\frac{(m_1-m_2)v_1+2m_2v_2}{m_1+m_2},\\quad v_2'=\\frac{2m_1v_1+(m_2-m_1)v_2}{m_1+m_2}"
+        },
+        {
+          "type": "text",
+          "value": "Isolated two-body system; signed velocities."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "energy-momentum-calc-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 10 N force acts over 3 m at 60°. Find work."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "15 J."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "energy-momentum-calc-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 2 kg object falls 5 m from rest, neglecting drag. Find speed (g = 9.8)."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v=\\sqrt{2gh}"
+        },
+        {
+          "type": "text",
+          "value": "About 9.90 m/s."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "energy-momentum-calc-collision",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 2 kg cart at 3 m/s sticks to a stationary 1 kg cart. Find final speed and lost kinetic energy."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "2 m/s; initial 9 J, final 6 J, loss 3 J."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

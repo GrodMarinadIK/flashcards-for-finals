@@ -1,0 +1,432 @@
+{
+  "id": "magnetic-forces",
+  "title": "Magnetism, Lorentz Force and Hall Effect",
+  "description": "Physics I — Week 12. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-12"
+  ],
+  "cards": [
+    {
+      "id": "magnetic-forces-poles",
+      "front": [
+        {
+          "type": "text",
+          "value": "State properties of magnetic poles."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Ordinary magnets have north and south poles; like repel, unlike attract; cutting a magnet produces smaller dipoles."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "magnetic-forces-field",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define magnetic flux density B."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Vector field describing magnetic forces; tesla (T = N/(A·m))."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-forces-lines",
+      "front": [
+        {
+          "type": "text",
+          "value": "How are magnetic field lines directed?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Outside bar magnet N to S, inside S to N; no isolated endpoints; dot means out of page, cross into page."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "magnetic-forces-lorentz",
+      "front": [
+        {
+          "type": "text",
+          "value": "State full Lorentz force law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=q(\\vec E+\\vec v\\times\\vec B)"
+        },
+        {
+          "type": "text",
+          "value": "q signed charge in C; E electric field, v velocity, B magnetic flux density; F in N."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-forces-mag-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Magnitude and direction of magnetic force on charge?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F_B=\\lvert q\\rvert vB\\sin\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Right-hand rule for positive charge, reverse for negative. θ between v and B."
+        },
+        {
+          "type": "svg",
+          "src": "assets/lorentz.svg",
+          "alt": "lorentz"
+        }
+      ],
+      "tags": [
+        "formula",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-forces-zero-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "When does magnetic force vanish?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Charge at rest, B = 0, or velocity parallel/antiparallel to B."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "magnetic-forces-no-work",
+      "front": [
+        {
+          "type": "text",
+          "value": "Prove magnetic force does no work on a point charge."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "P_B=q(\\vec v\\times\\vec B)\\cdot\\vec v=0"
+        },
+        {
+          "type": "text",
+          "value": "Cross product perpendicular to velocity, so instantaneous magnetic power is zero; magnetic force changes direction, not speed."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "magnetic-forces-ampere-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Force on straight current-carrying wire in uniform B?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=I\\vec L\\times\\vec B,\\quad F=ILB\\sin\\theta"
+        },
+        {
+          "type": "text",
+          "value": "L vector along conventional current, length in m; θ between L and B."
+        }
+      ],
+      "tags": [
+        "law",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-forces-wire-derive",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive force on current-carrying wire from carrier force."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Sum nAL carrier forces; use current density J = nqvd and I = JA."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "magnetic-forces-moment",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define magnetic dipole moment of planar current loop."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec\\mu=NIA\\hat n"
+        },
+        {
+          "type": "text",
+          "value": "Vector along right-hand normal; A·m²."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "magnetic-forces-loop-torque",
+      "front": [
+        {
+          "type": "text",
+          "value": "Torque on a current loop in uniform field?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec\\tau=\\vec\\mu\\times\\vec B,\\quad\\tau=NIAB\\sin\\theta"
+        },
+        {
+          "type": "text",
+          "value": "θ between magnetic moment and B; torque N·m."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-forces-loop-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Potential energy of magnetic dipole?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "U=-\\vec\\mu\\cdot\\vec B"
+        },
+        {
+          "type": "text",
+          "value": "Minimum when moment aligns with field."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-forces-circle",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive radius of charged particle in uniform magnetic field."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lvert q\\rvert v_\\perp B=mv_\\perp^2/r,\\quad r=mv_\\perp/(\\lvert q\\rvert B)"
+        },
+        {
+          "type": "text",
+          "value": "Nonrelativistic, no electric field; equate magnetic and centripetal force for perpendicular velocity."
+        }
+      ],
+      "tags": [
+        "derivation",
+        "exam"
+      ]
+    },
+    {
+      "id": "magnetic-forces-period",
+      "front": [
+        {
+          "type": "text",
+          "value": "Cyclotron angular frequency and period?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\omega_c=\\lvert q\\rvert B/m,\\quad T=2\\pi m/(\\lvert q\\rvert B)"
+        },
+        {
+          "type": "text",
+          "value": "Nonrelativistic uniform B, independent of speed."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-forces-helix",
+      "front": [
+        {
+          "type": "text",
+          "value": "Describe motion with both parallel and perpendicular velocity components."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Circular transverse motion plus uniform axial motion; pitch h = v∥T."
+        },
+        {
+          "type": "svg",
+          "src": "assets/helix.svg",
+          "alt": "helix"
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "magnetic-forces-selector",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does crossed-field velocity selector work?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v=E/B"
+        },
+        {
+          "type": "text",
+          "value": "Electric and magnetic forces cancel for appropriate perpendicular orientation; speed E/B."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-forces-hall",
+      "front": [
+        {
+          "type": "text",
+          "value": "Explain Hall effect."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Magnetic deflection of moving carriers builds transverse electric field until transverse forces balance."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "magnetic-forces-hall-formula",
+      "front": [
+        {
+          "type": "text",
+          "value": "Hall voltage magnitude for one carrier species?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\lvert V_H\\rvert=IB/(n\\lvert q\\rvert t),\\quad R_H=1/(nq)"
+        },
+        {
+          "type": "text",
+          "value": "I current, B perpendicular field, n density, t thickness along B; voltage polarity identifies carrier sign."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "magnetic-forces-calc-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "A +2 μC charge moves at 300 m/s perpendicular to 0.5 T. Find force."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "3 × 10⁻⁴ N."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "magnetic-forces-calc-wire",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 0.4 m wire carries 5 A perpendicular to 0.2 T. Find force."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "0.4 N."
+        }
+      ],
+      "tags": [
+        "calculation",
+        "exam"
+      ]
+    }
+  ]
+}

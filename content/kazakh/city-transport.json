@@ -1,0 +1,318 @@
+{
+  "id": "city-transport",
+  "title": "Қала және көлік — Город и транспорт",
+  "tags": [
+    "exam",
+    "vocabulary"
+  ],
+  "kind": "vocab",
+  "lang": {
+    "target": "kk",
+    "native": [
+      "ru",
+      "en"
+    ]
+  },
+  "cards": [
+    {
+      "id": "city-transport-001",
+      "kk": "қала",
+      "ru": "город",
+      "en": "city"
+    },
+    {
+      "id": "city-transport-002",
+      "kk": "ауыл",
+      "ru": "село",
+      "en": "village"
+    },
+    {
+      "id": "city-transport-003",
+      "kk": "облыс",
+      "ru": "область",
+      "en": "region"
+    },
+    {
+      "id": "city-transport-004",
+      "kk": "аудан",
+      "ru": "район",
+      "en": "district"
+    },
+    {
+      "id": "city-transport-005",
+      "kk": "көше",
+      "ru": "улица",
+      "en": "street"
+    },
+    {
+      "id": "city-transport-006",
+      "kk": "ғимарат",
+      "ru": "здание",
+      "en": "building"
+    },
+    {
+      "id": "city-transport-007",
+      "kk": "үй",
+      "ru": "дом",
+      "en": "house"
+    },
+    {
+      "id": "city-transport-008",
+      "kk": "қабат",
+      "ru": "этаж",
+      "en": "floor"
+    },
+    {
+      "id": "city-transport-009",
+      "kk": "орналасу",
+      "ru": "располагаться",
+      "en": "to be located"
+    },
+    {
+      "id": "city-transport-010",
+      "kk": "жақын",
+      "ru": "близкий; близко",
+      "en": "near"
+    },
+    {
+      "id": "city-transport-011",
+      "kk": "алыс",
+      "ru": "далёкий; далеко",
+      "en": "far"
+    },
+    {
+      "id": "city-transport-012",
+      "kk": "аялдама",
+      "ru": "остановка",
+      "en": "bus stop"
+    },
+    {
+      "id": "city-transport-013",
+      "kk": "бағыт",
+      "ru": "направление; маршрут",
+      "en": "direction; route"
+    },
+    {
+      "id": "city-transport-014",
+      "kk": "жол",
+      "ru": "дорога; путь",
+      "en": "road; way"
+    },
+    {
+      "id": "city-transport-015",
+      "kk": "жол қиылысы",
+      "ru": "перекрёсток",
+      "en": "intersection"
+    },
+    {
+      "id": "city-transport-016",
+      "kk": "бағдаршам",
+      "ru": "светофор",
+      "en": "traffic light"
+    },
+    {
+      "id": "city-transport-017",
+      "kk": "жаяу жүргінші",
+      "ru": "пешеход",
+      "en": "pedestrian"
+    },
+    {
+      "id": "city-transport-018",
+      "kk": "көлік",
+      "ru": "транспорт",
+      "en": "transport"
+    },
+    {
+      "id": "city-transport-019",
+      "kk": "қоғамдық көлік",
+      "ru": "общественный транспорт",
+      "en": "public transport"
+    },
+    {
+      "id": "city-transport-020",
+      "kk": "автобуспен жүру",
+      "ru": "ездить на автобусе",
+      "en": "to travel by bus"
+    },
+    {
+      "id": "city-transport-021",
+      "kk": "автобусқа міну",
+      "ru": "садиться в автобус",
+      "en": "to get on a bus"
+    },
+    {
+      "id": "city-transport-022",
+      "kk": "автобустан түсу",
+      "ru": "выходить из автобуса",
+      "en": "to get off a bus"
+    },
+    {
+      "id": "city-transport-023",
+      "kk": "жаяу жүру",
+      "ru": "ходить пешком",
+      "en": "to walk"
+    },
+    {
+      "id": "city-transport-024",
+      "kk": "жетіп бару",
+      "ru": "добраться",
+      "en": "to reach"
+    },
+    {
+      "id": "city-transport-025",
+      "kk": "адасу",
+      "ru": "заблудиться",
+      "en": "to get lost"
+    },
+    {
+      "id": "city-transport-026",
+      "kk": "жолдан жаңылу",
+      "ru": "сбиться с пути",
+      "en": "to lose one's way"
+    },
+    {
+      "id": "city-transport-027",
+      "kk": "жоғалу",
+      "ru": "потеряться; исчезнуть",
+      "en": "to disappear; get lost"
+    },
+    {
+      "id": "city-transport-028",
+      "kk": "оңға бұрылу",
+      "ru": "повернуть направо",
+      "en": "to turn right"
+    },
+    {
+      "id": "city-transport-029",
+      "kk": "солға бұрылу",
+      "ru": "повернуть налево",
+      "en": "to turn left"
+    },
+    {
+      "id": "city-transport-030",
+      "kk": "тура жүру",
+      "ru": "идти прямо",
+      "en": "to go straight"
+    },
+    {
+      "id": "city-transport-031",
+      "kk": "алдында",
+      "ru": "перед",
+      "en": "in front of"
+    },
+    {
+      "id": "city-transport-032",
+      "kk": "артында",
+      "ru": "позади",
+      "en": "behind"
+    },
+    {
+      "id": "city-transport-033",
+      "kk": "жанында",
+      "ru": "рядом с",
+      "en": "next to"
+    },
+    {
+      "id": "city-transport-034",
+      "kk": "арасында",
+      "ru": "между",
+      "en": "between"
+    },
+    {
+      "id": "city-transport-035",
+      "kk": "ішінде",
+      "ru": "внутри",
+      "en": "inside"
+    },
+    {
+      "id": "city-transport-036",
+      "kk": "үстінде",
+      "ru": "на; над",
+      "en": "on; above"
+    },
+    {
+      "id": "city-transport-037",
+      "kk": "астында",
+      "ru": "под",
+      "en": "under"
+    },
+    {
+      "id": "city-transport-038",
+      "kk": "кітапхана",
+      "ru": "библиотека",
+      "en": "library"
+    },
+    {
+      "id": "city-transport-039",
+      "kk": "мұражай",
+      "ru": "музей",
+      "en": "museum"
+    },
+    {
+      "id": "city-transport-040",
+      "kk": "саябақ",
+      "ru": "парк",
+      "en": "park"
+    },
+    {
+      "id": "city-transport-041",
+      "kk": "алаң",
+      "ru": "площадь; площадка",
+      "en": "square; ground"
+    },
+    {
+      "id": "city-transport-042",
+      "kk": "аурухана",
+      "ru": "больница",
+      "en": "hospital"
+    },
+    {
+      "id": "city-transport-043",
+      "kk": "дәріхана",
+      "ru": "аптека",
+      "en": "pharmacy"
+    },
+    {
+      "id": "city-transport-044",
+      "kk": "мектеп",
+      "ru": "школа",
+      "en": "school"
+    },
+    {
+      "id": "city-transport-045",
+      "kk": "әуежай",
+      "ru": "аэропорт",
+      "en": "airport"
+    },
+    {
+      "id": "city-transport-046",
+      "kk": "теміржол вокзалы",
+      "ru": "железнодорожный вокзал",
+      "en": "railway station"
+    },
+    {
+      "id": "city-transport-047",
+      "kk": "қоғамдық орын",
+      "ru": "общественное место",
+      "en": "public place"
+    },
+    {
+      "id": "city-transport-048",
+      "kk": "мәдени орын",
+      "ru": "культурное место",
+      "en": "cultural venue"
+    },
+    {
+      "id": "city-transport-049",
+      "kk": "көрме",
+      "ru": "выставка",
+      "en": "exhibition"
+    },
+    {
+      "id": "city-transport-050",
+      "kk": "қойылым",
+      "ru": "спектакль",
+      "en": "performance"
+    }
+  ]
+}

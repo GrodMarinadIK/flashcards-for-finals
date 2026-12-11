@@ -1,0 +1,437 @@
+{
+  "id": "kinematics",
+  "title": "Mechanics: Kinematics and Units",
+  "description": "Physics I — Week 1. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-1"
+  ],
+  "cards": [
+    {
+      "id": "kinematics-mechanics",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is mechanics?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "The study of motion and its causes. Kinematics describes motion; dynamics relates motion to forces."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "kinematics-position",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is a position vector?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "A vector from the chosen origin to the object. SI unit: m."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units"
+      ]
+    },
+    {
+      "id": "kinematics-displacement",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish distance and displacement."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta\\vec r=\\vec r_f-\\vec r_i"
+        },
+        {
+          "type": "text",
+          "value": "Distance is total path length (scalar); displacement is final minus initial position (vector). Both in m."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "kinematics-velocity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define average and instantaneous velocity."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec v_{avg}=\\frac{\\Delta\\vec r}{\\Delta t},\\quad \\vec v=\\frac{d\\vec r}{dt}"
+        },
+        {
+          "type": "text",
+          "value": "Vector rate of change of position; m/s. Speed is its magnitude."
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "kinematics-acceleration",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define average and instantaneous acceleration."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec a_{avg}=\\frac{\\Delta\\vec v}{\\Delta t},\\quad \\vec a=\\frac{d\\vec v}{dt}"
+        },
+        {
+          "type": "text",
+          "value": "Vector rate of change of velocity; m/s²."
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "kinematics-constant-a",
+      "front": [
+        {
+          "type": "text",
+          "value": "State the constant-acceleration equations in one dimension."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v=v_0+at,\\quad x=x_0+v_0t+\\tfrac12at^2,\\quad v^2=v_0^2+2a(x-x_0)"
+        },
+        {
+          "type": "text",
+          "value": "Valid only for constant signed acceleration."
+        }
+      ],
+      "tags": [
+        "formula",
+        "conditions"
+      ]
+    },
+    {
+      "id": "kinematics-derive-x",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive position for constant acceleration."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "x-x_0=\\int_0^t(v_0+as)ds=v_0t+\\tfrac12at^2"
+        },
+        {
+          "type": "text",
+          "value": "Integrate acceleration to obtain velocity, then integrate velocity with initial position."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "kinematics-graph",
+      "front": [
+        {
+          "type": "text",
+          "value": "What do slopes and areas on motion graphs mean?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Slope of x–t is velocity; slope of v–t is acceleration; signed area under v–t is displacement; area under a–t is velocity change."
+        },
+        {
+          "type": "svg",
+          "src": "assets/motion-graphs.svg",
+          "alt": "motion graphs"
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "kinematics-freefall",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is free fall?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Motion under gravity alone. Near Earth, with upward positive, acceleration is −9.81 m/s²; neglect air resistance."
+        }
+      ],
+      "tags": [
+        "definition",
+        "conditions"
+      ]
+    },
+    {
+      "id": "kinematics-projectile",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give projectile coordinates for launch speed v₀ and angle θ."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "x=v_0\\cos\\theta\\,t,\\quad y=v_0\\sin\\theta\\,t-\\tfrac12gt^2"
+        },
+        {
+          "type": "text",
+          "value": "Uniform gravity, no drag, launch at origin."
+        },
+        {
+          "type": "svg",
+          "src": "assets/projectile.svg",
+          "alt": "projectile"
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "kinematics-trajectory",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive the projectile trajectory."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "y=x\\tan\\theta-\\frac{gx^2}{2v_0^2\\cos^2\\theta}"
+        },
+        {
+          "type": "text",
+          "value": "Eliminate time using horizontal motion; trajectory is parabolic."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "kinematics-range",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give flight time, range and maximum height for a projectile returning to launch height."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "T=\\frac{2v_0\\sin\\theta}{g},\\quad R=\\frac{v_0^2\\sin2\\theta}{g},\\quad H=\\frac{v_0^2\\sin^2\\theta}{2g}"
+        },
+        {
+          "type": "text",
+          "value": "No drag, uniform gravity; upward launch."
+        }
+      ],
+      "tags": [
+        "formula",
+        "conditions"
+      ]
+    },
+    {
+      "id": "kinematics-apex",
+      "front": [
+        {
+          "type": "text",
+          "value": "Is acceleration zero at the projectile apex?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No. Vertical velocity is zero but acceleration remains downward g."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "kinematics-circular",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define uniform circular motion."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Constant speed on a circle; velocity changes direction and acceleration points toward center."
+        },
+        {
+          "type": "svg",
+          "src": "assets/circular.svg",
+          "alt": "circular"
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "kinematics-centripetal",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give centripetal acceleration and its direction."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "a_c=\\frac{v^2}{r}=\\omega^2r"
+        },
+        {
+          "type": "text",
+          "value": "Inward, perpendicular to instantaneous velocity; m/s²."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "kinematics-period",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate period, frequency and angular speed."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "f=1/T,\\quad \\omega=2\\pi f,\\quad v=\\omega r"
+        },
+        {
+          "type": "text",
+          "value": "T in s, f in Hz, angular speed in rad/s."
+        }
+      ],
+      "tags": [
+        "formula",
+        "units"
+      ]
+    },
+    {
+      "id": "kinematics-units",
+      "front": [
+        {
+          "type": "text",
+          "value": "What are the SI base units used in mechanics?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Meter (m), kilogram (kg), second (s). Temperature uses kelvin (K); current uses ampere (A)."
+        }
+      ],
+      "tags": [
+        "units"
+      ]
+    },
+    {
+      "id": "kinematics-dimensions",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is dimensional homogeneity?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Every additive term in a physical equation must have the same dimensions. It cannot prove a numerical coefficient is correct."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "kinematics-calc-motion",
+      "front": [
+        {
+          "type": "text",
+          "value": "A body starts at rest with acceleration 3 m/s² for 4 s. Find speed and displacement."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v=3(4),\\quad \\Delta x=\\tfrac12(3)(4^2)"
+        },
+        {
+          "type": "text",
+          "value": "12 m/s and 24 m."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "kinematics-calc-circle",
+      "front": [
+        {
+          "type": "text",
+          "value": "A particle travels at 6 m/s around a circle of radius 2 m. Find acceleration."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "18 m/s² inward."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

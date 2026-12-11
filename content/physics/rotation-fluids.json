@@ -1,0 +1,522 @@
+{
+  "id": "rotation-fluids",
+  "title": "Rotational Mechanics and Fluids",
+  "description": "Physics I — Week 3. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-3"
+  ],
+  "cards": [
+    {
+      "id": "rotation-fluids-angular",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define angular displacement, velocity and acceleration."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\omega=d\\theta/dt,\\quad\\alpha=d\\omega/dt"
+        },
+        {
+          "type": "text",
+          "value": "Angle in rad, angular velocity rad/s, angular acceleration rad/s²."
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-linear",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relate angular and linear quantities at radius r."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "s=r\\theta,\\quad v=r\\omega,\\quad a_t=r\\alpha"
+        },
+        {
+          "type": "text",
+          "value": "Fixed axis; tangential acceleration differs from centripetal acceleration."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-rot-kin",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give constant angular acceleration equations."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\omega=\\omega_0+\\alpha t,\\quad\\theta=\\theta_0+\\omega_0t+\\tfrac12\\alpha t^2"
+        },
+        {
+          "type": "text",
+          "value": "Fixed axis, constant α."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-inertia",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define moment of inertia about an axis."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=\\int r_\\perp^2\\,dm"
+        },
+        {
+          "type": "text",
+          "value": "Resistance to angular acceleration; depends on mass distribution, kg·m²."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "rotation-fluids-shapes",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give moments of inertia of hoop, solid disk, solid sphere and thin rod about central axes."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I_{hoop}=MR^2,\\ I_{disk}=\\tfrac12MR^2,\\ I_{sphere}=\\tfrac25MR^2,\\ I_{rod}=\\tfrac1{12}ML^2"
+        },
+        {
+          "type": "text",
+          "value": "Hoop and disk about symmetry axis; sphere about diameter; rod perpendicular through center."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-parallel-axis",
+      "front": [
+        {
+          "type": "text",
+          "value": "State parallel-axis theorem."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I=I_{CM}+Md^2"
+        },
+        {
+          "type": "text",
+          "value": "Axes parallel, distance d from center-of-mass axis."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "rotation-fluids-torque",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define torque."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec\\tau=\\vec r\\times\\vec F,\\quad\\tau=rF\\sin\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Vector moment of force about a point; N·m (not called joule)."
+        },
+        {
+          "type": "svg",
+          "src": "assets/torque.svg",
+          "alt": "torque"
+        }
+      ],
+      "tags": [
+        "definition",
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-rot-dynamics",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Newton’s second law for rotation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sum\\vec\\tau=\\frac{d\\vec L}{dt}"
+        },
+        {
+          "type": "text",
+          "value": "General torque is angular momentum derivative; fixed principal axis and constant I gives τ = Iα."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "rotation-fluids-angular-momentum",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define angular momentum."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec L=\\vec r\\times\\vec p"
+        },
+        {
+          "type": "text",
+          "value": "Vector, kg·m²/s; for rotation about a principal axis L = Iω."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "rotation-fluids-conservation",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why does a skater spin faster when pulling arms inward?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "I_i\\omega_i=I_f\\omega_f"
+        },
+        {
+          "type": "text",
+          "value": "External torque negligible, so Iω stays constant; smaller I means larger ω."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "rotation-fluids-rot-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Rotational kinetic energy about a fixed axis?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "K_{rot}=\\tfrac12I\\omega^2"
+        },
+        {
+          "type": "text",
+          "value": "Scalar, J."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-rolling",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is the no-slip rolling condition?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "v_{CM}=R\\omega,\\quad K=\\tfrac12Mv_{CM}^2+\\tfrac12I_{CM}\\omega^2"
+        },
+        {
+          "type": "text",
+          "value": "Center-of-mass speed equals radius times angular speed."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-pressure",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define pressure."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "p=F_\\perp/A"
+        },
+        {
+          "type": "text",
+          "value": "Normal force per area; scalar, Pa = N/m²."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "rotation-fluids-hydrostatic",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give pressure at depth h."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "p=p_0+\\rho gh"
+        },
+        {
+          "type": "text",
+          "value": "Static fluid of constant density under uniform gravity."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-pascal",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Pascal’s principle."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F_1/A_1=F_2/A_2"
+        },
+        {
+          "type": "text",
+          "value": "A pressure increment applied to a confined static fluid is transmitted throughout it."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "rotation-fluids-buoyancy",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Archimedes’ principle."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F_b=\\rho_f gV_{disp}"
+        },
+        {
+          "type": "text",
+          "value": "Upward buoyant force equals weight of displaced fluid."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "rotation-fluids-float",
+      "front": [
+        {
+          "type": "text",
+          "value": "What fraction of a floating homogeneous object is submerged?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "V_{sub}/V=\\rho_{obj}/\\rho_f"
+        },
+        {
+          "type": "text",
+          "value": "For equilibrium in a fluid with negligible air buoyancy."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "rotation-fluids-continuity",
+      "front": [
+        {
+          "type": "text",
+          "value": "State fluid continuity equation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\rho_1A_1v_1=\\rho_2A_2v_2"
+        },
+        {
+          "type": "text",
+          "value": "Steady flow; mass flow rate conserved. Incompressible case A₁v₁ = A₂v₂."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "rotation-fluids-bernoulli",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Bernoulli’s equation and assumptions."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "p+\\tfrac12\\rho v^2+\\rho gh=\\mathrm{const}"
+        },
+        {
+          "type": "text",
+          "value": "Steady, incompressible, inviscid flow along a streamline, no energy addition or loss."
+        },
+        {
+          "type": "svg",
+          "src": "assets/bernoulli.svg",
+          "alt": "bernoulli"
+        }
+      ],
+      "tags": [
+        "law",
+        "conditions"
+      ]
+    },
+    {
+      "id": "rotation-fluids-viscosity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define dynamic viscosity."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\tau=\\eta\\,du/dy"
+        },
+        {
+          "type": "text",
+          "value": "Resistance to shear flow; Pa·s. For Newtonian fluid, shear stress proportional to velocity gradient."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "rotation-fluids-reynolds",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define Reynolds number and its physical meaning."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "Re=\\frac{\\rho vL}{\\eta}"
+        },
+        {
+          "type": "text",
+          "value": "Dimensionless ratio of inertial to viscous effects; transition depends on geometry and disturbances."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "rotation-fluids-calc-hydro",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find gauge pressure 5 m below water surface (ρ = 1000 kg/m³, g = 9.8)."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "49 kPa."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "rotation-fluids-calc-flow",
+      "front": [
+        {
+          "type": "text",
+          "value": "Pipe area halves in steady incompressible flow. What happens to speed?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "It doubles by continuity."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

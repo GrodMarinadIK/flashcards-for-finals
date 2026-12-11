@@ -1,0 +1,497 @@
+{
+  "id": "relativity",
+  "title": "Special Theory of Relativity",
+  "description": "Physics I — Week 14. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-14"
+  ],
+  "cards": [
+    {
+      "id": "relativity-postulates",
+      "front": [
+        {
+          "type": "text",
+          "value": "State the two postulates of special relativity."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Physics laws identical in all inertial frames; vacuum light speed c identical for all inertial observers regardless of source motion."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "relativity-inertial",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define inertial reference frame."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "A frame in which force-free bodies move at constant velocity."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "relativity-lorentz-factor",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define Lorentz factor."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\gamma=1/\\sqrt{1-v^2/c^2}"
+        },
+        {
+          "type": "text",
+          "value": "Dimensionless; v relative speed, c vacuum light speed 299792458 m/s."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-transform",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Lorentz transformation for S′ moving at +v along x."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "x'=\\gamma(x-vt),\\quad t'=\\gamma(t-vx/c^2),\\quad y'=y,\\ z'=z"
+        },
+        {
+          "type": "text",
+          "value": "Origins coincide at t = t′ = 0; y and z unchanged."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-inverse",
+      "front": [
+        {
+          "type": "text",
+          "value": "How obtain inverse Lorentz transformation?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Exchange primed and unprimed variables and replace v by −v."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-simultaneity",
+      "front": [
+        {
+          "type": "text",
+          "value": "Are spatially separated simultaneous events simultaneous in every frame?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No. If Δt = 0 but Δx ≠ 0, Δt′ = −γvΔx/c²."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-interval",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give invariant spacetime interval."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "s^2=c^2\\Delta t^2-\\Delta x^2-\\Delta y^2-\\Delta z^2"
+        },
+        {
+          "type": "text",
+          "value": "Same in every inertial frame; signature +−−−."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-length",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define proper length and length contraction."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "L=L_0/\\gamma"
+        },
+        {
+          "type": "text",
+          "value": "Proper length L₀ measured at rest; moving length measured with simultaneous endpoints in observer frame. Only longitudinal dimension contracts."
+        },
+        {
+          "type": "svg",
+          "src": "assets/length.svg",
+          "alt": "length"
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-length-derive",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive length contraction from Lorentz transform."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Measure endpoints simultaneously in S (Δt = 0), rod at rest in S′; Δx′ = γΔx, so L₀ = γL."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "relativity-time",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define proper time and time dilation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta t=\\gamma\\Delta\\tau"
+        },
+        {
+          "type": "text",
+          "value": "Proper time Δτ measured by one clock present at both events; coordinate interval in frame where clock moves is γΔτ."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-light-clock",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive time dilation using transverse light clock."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\Delta t=\\Delta\\tau/\\sqrt{1-v^2/c^2}"
+        },
+        {
+          "type": "text",
+          "value": "Half-trip in moving frame satisfies (cΔt/2)² = d² + (vΔt/2)²; rest half-trip d = cΔτ/2."
+        },
+        {
+          "type": "svg",
+          "src": "assets/light-clock.svg",
+          "alt": "light clock"
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "relativity-twins",
+      "front": [
+        {
+          "type": "text",
+          "value": "Resolve twin paradox."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Traveling twin follows different spacetime path and changes inertial frames; accumulated proper times need not agree."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-momentum",
+      "front": [
+        {
+          "type": "text",
+          "value": "Relativistic momentum of massive particle?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec p=\\gamma m\\vec v"
+        },
+        {
+          "type": "text",
+          "value": "Vector kg·m/s; m invariant rest mass."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-energy",
+      "front": [
+        {
+          "type": "text",
+          "value": "Give rest, total and kinetic relativistic energies."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E_0=mc^2,\\quad E=\\gamma mc^2,\\quad K=(\\gamma-1)mc^2"
+        },
+        {
+          "type": "text",
+          "value": "Scalar in J; mass invariant."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-energy-momentum",
+      "front": [
+        {
+          "type": "text",
+          "value": "Derive energy–momentum relation."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "E^2-p^2c^2=m^2c^4"
+        },
+        {
+          "type": "text",
+          "value": "Substitute E = γmc² and p = γmv; use γ²(1−v²/c²) = 1."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "relativity-photon",
+      "front": [
+        {
+          "type": "text",
+          "value": "Energy–momentum relation for massless particle?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "E = pc; travels at c in vacuum."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "relativity-classical",
+      "front": [
+        {
+          "type": "text",
+          "value": "How does relativistic kinetic energy recover classical result?"
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "K\\approx\\tfrac12mv^2"
+        },
+        {
+          "type": "text",
+          "value": "Expand γ ≈ 1 + v²/(2c²) for v ≪ c."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "relativity-speed-limit",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why can a massive particle not reach light speed?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "γ and required energy diverge as v approaches c."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-newton",
+      "front": [
+        {
+          "type": "text",
+          "value": "State relativistic second law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F=d(\\gamma m\\vec v)/dt"
+        },
+        {
+          "type": "text",
+          "value": "Force is rate of relativistic momentum change, not generally ma."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "relativity-third",
+      "front": [
+        {
+          "type": "text",
+          "value": "Does instantaneous Newton’s third law always hold in relativity?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Not for separated interacting particles; total momentum including fields is conserved."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-applications",
+      "front": [
+        {
+          "type": "text",
+          "value": "Name applications of special relativity."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Particle accelerators, muon lifetime, relativistic astrophysics, GPS (also needs general relativity)."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "relativity-calc-gamma",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find γ at v = 0.8c."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "5/3 ≈ 1.667."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "relativity-calc-length",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 100 m rest-length rod moves at 0.8c. Find measured length."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "60 m."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "relativity-calc-time",
+      "front": [
+        {
+          "type": "text",
+          "value": "A moving clock measures 6 years at constant 0.8c. Find coordinate interval."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "10 years."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}

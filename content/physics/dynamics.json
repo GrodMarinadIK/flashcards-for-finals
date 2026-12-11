@@ -1,0 +1,374 @@
+{
+  "id": "dynamics",
+  "title": "Mechanics: Newton’s Laws and Forces",
+  "description": "Physics I — Week 1. SI units unless stated otherwise.",
+  "tags": [
+    "physics",
+    "week-1"
+  ],
+  "cards": [
+    {
+      "id": "dynamics-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Define force and its SI unit."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Vector interaction that changes momentum; newton, N = kg·m/s²."
+        }
+      ],
+      "tags": [
+        "definition",
+        "units"
+      ]
+    },
+    {
+      "id": "dynamics-inertia",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Newton’s first law."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "In an inertial frame, an object maintains rest or constant velocity unless acted on by a nonzero net force."
+        }
+      ],
+      "tags": [
+        "law",
+        "conditions"
+      ]
+    },
+    {
+      "id": "dynamics-second",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Newton’s second law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\sum\\vec F=\\frac{d\\vec p}{dt}=m\\vec a"
+        },
+        {
+          "type": "text",
+          "value": "Net external force equals rate of momentum change; for constant mass, F = ma."
+        }
+      ],
+      "tags": [
+        "law",
+        "formula"
+      ]
+    },
+    {
+      "id": "dynamics-third",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Newton’s third law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec F_{AB}=-\\vec F_{BA}"
+        },
+        {
+          "type": "text",
+          "value": "Interaction forces on two different bodies are equal in magnitude and opposite in direction in Newtonian mechanics."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "dynamics-pairs",
+      "front": [
+        {
+          "type": "text",
+          "value": "Why do action and reaction not cancel on one free-body diagram?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "They act on different bodies. Only forces acting on the chosen body are summed."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "dynamics-mass",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish mass and weight."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "\\vec W=m\\vec g"
+        },
+        {
+          "type": "text",
+          "value": "Mass measures inertia (kg, scalar); gravitational weight is a force (N, vector)."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dynamics-normal",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is the normal force?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Contact force perpendicular to the surface; not necessarily equal to mg."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dynamics-friction",
+      "front": [
+        {
+          "type": "text",
+          "value": "Distinguish static and kinetic friction."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "0\\le f_s\\le\\mu_sN,\\quad f_k=\\mu_kN"
+        },
+        {
+          "type": "text",
+          "value": "Static friction adjusts up to its limit; kinetic friction opposes relative sliding. Coefficients are dimensionless."
+        }
+      ],
+      "tags": [
+        "formula",
+        "conditions"
+      ]
+    },
+    {
+      "id": "dynamics-spring",
+      "front": [
+        {
+          "type": "text",
+          "value": "State Hooke’s law."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "F_x=-kx"
+        },
+        {
+          "type": "text",
+          "value": "Restoring force proportional to displacement from equilibrium in the linear elastic range; k in N/m."
+        }
+      ],
+      "tags": [
+        "law"
+      ]
+    },
+    {
+      "id": "dynamics-tension",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is tension?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Pulling force along a taut string; uniform for an ideal massless string over a frictionless massless pulley."
+        }
+      ],
+      "tags": [
+        "definition",
+        "conditions"
+      ]
+    },
+    {
+      "id": "dynamics-fbd",
+      "front": [
+        {
+          "type": "text",
+          "value": "How do you construct a free-body diagram?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Isolate one body, draw only external forces, choose axes, resolve forces, apply Newton’s second law componentwise."
+        }
+      ],
+      "tags": [
+        "exam",
+        "conceptual"
+      ]
+    },
+    {
+      "id": "dynamics-incline",
+      "front": [
+        {
+          "type": "text",
+          "value": "Resolve weight on an incline of angle θ."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Parallel component down slope; perpendicular component into slope. For no other normal forces and no normal acceleration, N = mg cos θ."
+        },
+        {
+          "type": "svg",
+          "src": "assets/incline.svg",
+          "alt": "incline"
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dynamics-incline-a",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find acceleration down a frictionless incline."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "a=g\\sin\\theta"
+        },
+        {
+          "type": "text",
+          "value": "Along slope, mg sin θ = ma."
+        }
+      ],
+      "tags": [
+        "derivation"
+      ]
+    },
+    {
+      "id": "dynamics-incline-friction",
+      "front": [
+        {
+          "type": "text",
+          "value": "Find acceleration of a block sliding down a rough incline."
+        }
+      ],
+      "back": [
+        {
+          "type": "tex",
+          "value": "a=g(\\sin\\theta-\\mu_k\\cos\\theta)"
+        },
+        {
+          "type": "text",
+          "value": "Assume kinetic friction and no other forces."
+        }
+      ],
+      "tags": [
+        "formula"
+      ]
+    },
+    {
+      "id": "dynamics-equilibrium",
+      "front": [
+        {
+          "type": "text",
+          "value": "What is translational equilibrium?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "Zero net force; acceleration zero, not necessarily velocity zero."
+        }
+      ],
+      "tags": [
+        "definition"
+      ]
+    },
+    {
+      "id": "dynamics-centripetal-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "Is centripetal force an additional force?"
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "No. It is the inward component of the net physical forces."
+        }
+      ],
+      "tags": [
+        "conceptual"
+      ]
+    },
+    {
+      "id": "dynamics-calc-force",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 5 kg block has horizontal forces 20 N right and 5 N left. Find acceleration."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "3 m/s² right."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    },
+    {
+      "id": "dynamics-calc-friction",
+      "front": [
+        {
+          "type": "text",
+          "value": "A 10 kg block slides on a horizontal surface with μk = 0.2. Find friction (g = 9.8)."
+        }
+      ],
+      "back": [
+        {
+          "type": "text",
+          "value": "19.6 N opposite sliding."
+        }
+      ],
+      "tags": [
+        "calculation"
+      ]
+    }
+  ]
+}
